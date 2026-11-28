@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-rank-live",
+  "kind": "rank_live",
+  "mode": "parent-only",
+  "childManaged": false,
+  "keyType": "bundle-name",
+  "urlTemplate": "https://untitled-world.github.io/untitled-rank-live/{path}",
+  "deliveryBaseUrl": "https://untitled-world.github.io/untitled-rank-live/",
+  "status": "ready"
+}
