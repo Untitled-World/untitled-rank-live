@@ -1,0 +1,3467 @@
+{
+  "schemaVersion": 1,
+  "name": "untitled-rank-live",
+  "kind": "rank_live",
+  "assetVersion": "7.1.0.95",
+  "updatedAt": "2026-11-28T07:43:11.033237+00:00",
+  "bundleCount": 118,
+  "fileCount": 343,
+  "totalBytes": 7435479,
+  "files": [
+    {
+      "path": "honor/common/tier_01/main.png",
+      "bundleName": "rank_live/honor/common/tier_01",
+      "sha256": "e35d379931131f27c4e923b7699e4759ec0b34485525fc773bbc6627e90e18cf",
+      "size": 5360,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_01/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_01",
+      "sha256": "e35d379931131f27c4e923b7699e4759ec0b34485525fc773bbc6627e90e18cf",
+      "size": 5360,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_01/sub.png",
+      "bundleName": "rank_live/honor/common/tier_01",
+      "sha256": "6aecf157f15ae25356569f842ad0bdb67920a91dda61cac0f738536abba33f2c",
+      "size": 3866,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_01/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_01",
+      "sha256": "6aecf157f15ae25356569f842ad0bdb67920a91dda61cac0f738536abba33f2c",
+      "size": 3866,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_02/main.png",
+      "bundleName": "rank_live/honor/common/tier_02",
+      "sha256": "3a1f628eeb2b8a4e517af32ba230260740774bfbed1ea94306524ad91054f309",
+      "size": 5402,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_02/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_02",
+      "sha256": "3a1f628eeb2b8a4e517af32ba230260740774bfbed1ea94306524ad91054f309",
+      "size": 5402,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_02/sub.png",
+      "bundleName": "rank_live/honor/common/tier_02",
+      "sha256": "0a8262a4f5999e711266d62425341f1e9b62159ba5621683cc753e367de70ed2",
+      "size": 3940,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_02/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_02",
+      "sha256": "0a8262a4f5999e711266d62425341f1e9b62159ba5621683cc753e367de70ed2",
+      "size": 3940,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_03/main.png",
+      "bundleName": "rank_live/honor/common/tier_03",
+      "sha256": "ac14b9a9292572177953280698d89c286316fd06aeb1a235b287d420f397c618",
+      "size": 5438,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_03/sub.png",
+      "bundleName": "rank_live/honor/common/tier_03",
+      "sha256": "d4be49c7df63f66434b7a73c95ccfd143e2c08afe585693e539e5a2ea216e928",
+      "size": 3978,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_03/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_03",
+      "sha256": "ac14b9a9292572177953280698d89c286316fd06aeb1a235b287d420f397c618",
+      "size": 5438,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_03/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_03",
+      "sha256": "d4be49c7df63f66434b7a73c95ccfd143e2c08afe585693e539e5a2ea216e928",
+      "size": 3978,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_04/main.png",
+      "bundleName": "rank_live/honor/common/tier_04",
+      "sha256": "f4a00deb5ebf386a89e66fdae017aae565a6f6b03aaa3addc7f8355de7553c5c",
+      "size": 5224,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_04/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_04",
+      "sha256": "f4a00deb5ebf386a89e66fdae017aae565a6f6b03aaa3addc7f8355de7553c5c",
+      "size": 5224,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_04/sub.png",
+      "bundleName": "rank_live/honor/common/tier_04",
+      "sha256": "4d525c02ad374385b0ea42648d45ca343194e77391ba7dec22fe22b60f019f21",
+      "size": 3834,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_04/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_04",
+      "sha256": "4d525c02ad374385b0ea42648d45ca343194e77391ba7dec22fe22b60f019f21",
+      "size": 3834,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_05/main.png",
+      "bundleName": "rank_live/honor/common/tier_05",
+      "sha256": "2db305b723fdde5f88239d527d04594b51b147d325ea3a6670d4868309b6da0d",
+      "size": 6341,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_05/sub.png",
+      "bundleName": "rank_live/honor/common/tier_05",
+      "sha256": "e0f6723b47b77c4551bf36b5b1f231d6f460995a6a825c7b0fed0312b288b82f",
+      "size": 4488,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_05/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_05",
+      "sha256": "2db305b723fdde5f88239d527d04594b51b147d325ea3a6670d4868309b6da0d",
+      "size": 6341,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_05/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_05",
+      "sha256": "e0f6723b47b77c4551bf36b5b1f231d6f460995a6a825c7b0fed0312b288b82f",
+      "size": 4488,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_06/sub.png",
+      "bundleName": "rank_live/honor/common/tier_06",
+      "sha256": "54aea273f8f241fb43ef87310ad2f199f2f8966fe48e37440fac8b4dfbd6b95b",
+      "size": 4492,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_06/main.png",
+      "bundleName": "rank_live/honor/common/tier_06",
+      "sha256": "f507e7ca772a920938e2d7f50a347057fb5de79bf3ec72ce1d270175a35a0ffc",
+      "size": 6380,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_06/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_06",
+      "sha256": "54aea273f8f241fb43ef87310ad2f199f2f8966fe48e37440fac8b4dfbd6b95b",
+      "size": 4492,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_06/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_06",
+      "sha256": "f507e7ca772a920938e2d7f50a347057fb5de79bf3ec72ce1d270175a35a0ffc",
+      "size": 6380,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_07/main.png",
+      "bundleName": "rank_live/honor/common/tier_07",
+      "sha256": "d2b50235c6e21e555af27cac3054dced4a905cf1c14313b8637c8c0fc971f91f",
+      "size": 6391,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_07/sub.png",
+      "bundleName": "rank_live/honor/common/tier_07",
+      "sha256": "38bc849eacfe4dd132acd3e9900d720f366f7cf62b0f9f2434440cee050e1cf0",
+      "size": 4542,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_07/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_07",
+      "sha256": "38bc849eacfe4dd132acd3e9900d720f366f7cf62b0f9f2434440cee050e1cf0",
+      "size": 4542,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_07/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_07",
+      "sha256": "d2b50235c6e21e555af27cac3054dced4a905cf1c14313b8637c8c0fc971f91f",
+      "size": 6391,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_08/main.png",
+      "bundleName": "rank_live/honor/common/tier_08",
+      "sha256": "1f5bd0d54f49d3538a8bccd073562e177ee40c0d8e2ce7a66c4bd6cb2509b679",
+      "size": 6178,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_08/sub.png",
+      "bundleName": "rank_live/honor/common/tier_08",
+      "sha256": "9a04b46a7aa7e20e88c8fcc07bea494945b3178d370267bf405be9260ea88d23",
+      "size": 4385,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_08/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_08",
+      "sha256": "1f5bd0d54f49d3538a8bccd073562e177ee40c0d8e2ce7a66c4bd6cb2509b679",
+      "size": 6178,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_08/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_08",
+      "sha256": "9a04b46a7aa7e20e88c8fcc07bea494945b3178d370267bf405be9260ea88d23",
+      "size": 4385,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_09/main.png",
+      "bundleName": "rank_live/honor/common/tier_09",
+      "sha256": "18f8b4ae18224ebce4f4e626359b2a9d2d4bb499112586fe5be23781de4e0825",
+      "size": 7119,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_09/sub.png",
+      "bundleName": "rank_live/honor/common/tier_09",
+      "sha256": "080c56066ea07b9fa5df384fd2b819a8f630c4ccb8c35349ec41871b16d7c2fc",
+      "size": 4839,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_09/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_09",
+      "sha256": "080c56066ea07b9fa5df384fd2b819a8f630c4ccb8c35349ec41871b16d7c2fc",
+      "size": 4839,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_09/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_09",
+      "sha256": "18f8b4ae18224ebce4f4e626359b2a9d2d4bb499112586fe5be23781de4e0825",
+      "size": 7119,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_10/main.png",
+      "bundleName": "rank_live/honor/common/tier_10",
+      "sha256": "41933a58c49a8052442b02d3996fcb96775598fb2fec283012329e9f791c4de2",
+      "size": 6799,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_10/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_10",
+      "sha256": "41933a58c49a8052442b02d3996fcb96775598fb2fec283012329e9f791c4de2",
+      "size": 6799,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_10/sub.png",
+      "bundleName": "rank_live/honor/common/tier_10",
+      "sha256": "5043fcef14b29fe14585a93e3c0c7ed4ed609bbdbdb88f37598492c9cb12ee5a",
+      "size": 4811,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_10/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_10",
+      "sha256": "5043fcef14b29fe14585a93e3c0c7ed4ed609bbdbdb88f37598492c9cb12ee5a",
+      "size": 4811,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_11/sub.png",
+      "bundleName": "rank_live/honor/common/tier_11",
+      "sha256": "c0a5af067a56b1bd7dea465348989d74b94b68de17fa5c07a00e0985c2b80d79",
+      "size": 4830,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_11/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_11",
+      "sha256": "c0a5af067a56b1bd7dea465348989d74b94b68de17fa5c07a00e0985c2b80d79",
+      "size": 4830,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_11/main.png",
+      "bundleName": "rank_live/honor/common/tier_11",
+      "sha256": "fb51a866206575306faa70fd18bc30ddfced2837570bde112b65829e89e57b38",
+      "size": 6866,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_11/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_11",
+      "sha256": "fb51a866206575306faa70fd18bc30ddfced2837570bde112b65829e89e57b38",
+      "size": 6866,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_12/main.png",
+      "bundleName": "rank_live/honor/common/tier_12",
+      "sha256": "6161c1f36fe0931da43b831b85f009ed1da3bbfa4833bc3f07c6f6c7df7dc139",
+      "size": 6671,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_12/sub.png",
+      "bundleName": "rank_live/honor/common/tier_12",
+      "sha256": "f02b1d6e818868946c0d11df98ec0b041fa0dc53d2fe81f1faa66477ea949f42",
+      "size": 4748,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_12/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_12",
+      "sha256": "6161c1f36fe0931da43b831b85f009ed1da3bbfa4833bc3f07c6f6c7df7dc139",
+      "size": 6671,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_12/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_12",
+      "sha256": "f02b1d6e818868946c0d11df98ec0b041fa0dc53d2fe81f1faa66477ea949f42",
+      "size": 4748,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_13/main.png",
+      "bundleName": "rank_live/honor/common/tier_13",
+      "sha256": "3818922631ab368557fa7f9341c56494d7867ecce5c745ab9d35b5f1e2757d99",
+      "size": 7390,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_13/sub.png",
+      "bundleName": "rank_live/honor/common/tier_13",
+      "sha256": "120a1b5ae3eba823f4f38a3950afdfcae7ea828c2c5efe23d65ef872d35140d5",
+      "size": 4740,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_13/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_13",
+      "sha256": "120a1b5ae3eba823f4f38a3950afdfcae7ea828c2c5efe23d65ef872d35140d5",
+      "size": 4740,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_13/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_13",
+      "sha256": "3818922631ab368557fa7f9341c56494d7867ecce5c745ab9d35b5f1e2757d99",
+      "size": 7390,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_14/main.png",
+      "bundleName": "rank_live/honor/common/tier_14",
+      "sha256": "049f2b66e0591f83657060b6c4c66f5dbab7661a35308991b39eba18cd0377ee",
+      "size": 7043,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_14/sub.png",
+      "bundleName": "rank_live/honor/common/tier_14",
+      "sha256": "46bd742e5895fe1b393e1d08a6508a3cd1ccaa8d2f1d0ba572760e04e62276b7",
+      "size": 4683,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_14/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_14",
+      "sha256": "46bd742e5895fe1b393e1d08a6508a3cd1ccaa8d2f1d0ba572760e04e62276b7",
+      "size": 4683,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_14/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_14",
+      "sha256": "049f2b66e0591f83657060b6c4c66f5dbab7661a35308991b39eba18cd0377ee",
+      "size": 7043,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_15/sub.png",
+      "bundleName": "rank_live/honor/common/tier_15",
+      "sha256": "9ec0a253b090ce0112b3227b41c1cf206f753d3508381002c17e09710734410d",
+      "size": 4706,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_15/main.png",
+      "bundleName": "rank_live/honor/common/tier_15",
+      "sha256": "bb65342cb9d29087b31e482122fa82ee4d006190a2a7715c3e9c5a236a3cae71",
+      "size": 7093,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_15/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_15",
+      "sha256": "9ec0a253b090ce0112b3227b41c1cf206f753d3508381002c17e09710734410d",
+      "size": 4706,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_15/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_15",
+      "sha256": "bb65342cb9d29087b31e482122fa82ee4d006190a2a7715c3e9c5a236a3cae71",
+      "size": 7093,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_16/sub.png",
+      "bundleName": "rank_live/honor/common/tier_16",
+      "sha256": "172507c1bfef966a6b5193bfbce1aea21e70c4646563edc6c81f0d4b02a3b3f6",
+      "size": 4620,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_16/main.png",
+      "bundleName": "rank_live/honor/common/tier_16",
+      "sha256": "8c6a00daf4fc9811cfed5f442784a1e2205fafb76d69da19d5c3d5907e0e5137",
+      "size": 6875,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_16/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_16",
+      "sha256": "8c6a00daf4fc9811cfed5f442784a1e2205fafb76d69da19d5c3d5907e0e5137",
+      "size": 6875,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_16/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_16",
+      "sha256": "172507c1bfef966a6b5193bfbce1aea21e70c4646563edc6c81f0d4b02a3b3f6",
+      "size": 4620,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_17/main.png",
+      "bundleName": "rank_live/honor/common/tier_17",
+      "sha256": "40204abb3b72476acfc5811278eab658b24eb14e01a443724ba041cbb869a1ef",
+      "size": 8072,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_17/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_17",
+      "sha256": "40204abb3b72476acfc5811278eab658b24eb14e01a443724ba041cbb869a1ef",
+      "size": 8072,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_17/sub.png",
+      "bundleName": "rank_live/honor/common/tier_17",
+      "sha256": "90326ebd0b9508cbe07405de7d6a1739b961672f080184e76face6eece9e5cf0",
+      "size": 5234,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_17/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_17",
+      "sha256": "90326ebd0b9508cbe07405de7d6a1739b961672f080184e76face6eece9e5cf0",
+      "size": 5234,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_18/main.png",
+      "bundleName": "rank_live/honor/common/tier_18",
+      "sha256": "104f37fcef9d6d0ad2b91547a096ac3f02ba4e3ef5db93e07039083b799667df",
+      "size": 7797,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_18/sub.png",
+      "bundleName": "rank_live/honor/common/tier_18",
+      "sha256": "199f85865ab80eb16a59a1ce3856cd57f835d0066fa30a80c5b95712d2b7e363",
+      "size": 5189,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_18/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_18",
+      "sha256": "104f37fcef9d6d0ad2b91547a096ac3f02ba4e3ef5db93e07039083b799667df",
+      "size": 7797,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_18/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_18",
+      "sha256": "199f85865ab80eb16a59a1ce3856cd57f835d0066fa30a80c5b95712d2b7e363",
+      "size": 5189,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_19/sub.png",
+      "bundleName": "rank_live/honor/common/tier_19",
+      "sha256": "75d35626411898b22044ed7c433f8a65a50190feb33872858bd8a3810febdf48",
+      "size": 5209,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_19/main.png",
+      "bundleName": "rank_live/honor/common/tier_19",
+      "sha256": "2ba0d2eb25cec45349c04e942f9066e03ee4066f12965de63fec6c3cc8a6bf0d",
+      "size": 7851,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_19/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_19",
+      "sha256": "75d35626411898b22044ed7c433f8a65a50190feb33872858bd8a3810febdf48",
+      "size": 5209,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_19/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_19",
+      "sha256": "2ba0d2eb25cec45349c04e942f9066e03ee4066f12965de63fec6c3cc8a6bf0d",
+      "size": 7851,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_20/main.png",
+      "bundleName": "rank_live/honor/common/tier_20",
+      "sha256": "417b1a343c680e9499b40e2282e54744ab0d7e8bc19c5d0d2f2af4e8448fa0a0",
+      "size": 7767,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_20/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_20",
+      "sha256": "417b1a343c680e9499b40e2282e54744ab0d7e8bc19c5d0d2f2af4e8448fa0a0",
+      "size": 7767,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_20/sub.png",
+      "bundleName": "rank_live/honor/common/tier_20",
+      "sha256": "94f35a83514da33c65ea65d12f3aa492c33c7b8d14d0cbb0c1769a5e6321ccc4",
+      "size": 5153,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_20/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_20",
+      "sha256": "94f35a83514da33c65ea65d12f3aa492c33c7b8d14d0cbb0c1769a5e6321ccc4",
+      "size": 5153,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_21/main.png",
+      "bundleName": "rank_live/honor/common/tier_21",
+      "sha256": "6b591a5dbd952076d4a4dbd3ecebfca301f056e3ce7d02d988d5c07e9c7ac07f",
+      "size": 11479,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_21/sub.png",
+      "bundleName": "rank_live/honor/common/tier_21",
+      "sha256": "154a61880261c4e80d97c8b1c9ffa6e75759a5971017b8b7a9f363200468d164",
+      "size": 7397,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_21/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_21",
+      "sha256": "154a61880261c4e80d97c8b1c9ffa6e75759a5971017b8b7a9f363200468d164",
+      "size": 7397,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_21/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_21",
+      "sha256": "6b591a5dbd952076d4a4dbd3ecebfca301f056e3ce7d02d988d5c07e9c7ac07f",
+      "size": 11479,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_22/sub.png",
+      "bundleName": "rank_live/honor/common/tier_22",
+      "sha256": "ee76c014b4b9c349dd2d2320a2502f71b32273f7f95ec9c91ce8a2a5bb845138",
+      "size": 7355,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_22/main.png",
+      "bundleName": "rank_live/honor/common/tier_22",
+      "sha256": "a06137bd0cf3fcf5f2a88afbf5f95e1867dc02e270b865aca383fec761dbf45f",
+      "size": 11229,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_22/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_22",
+      "sha256": "ee76c014b4b9c349dd2d2320a2502f71b32273f7f95ec9c91ce8a2a5bb845138",
+      "size": 7355,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_22/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_22",
+      "sha256": "a06137bd0cf3fcf5f2a88afbf5f95e1867dc02e270b865aca383fec761dbf45f",
+      "size": 11229,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_23/sub.png",
+      "bundleName": "rank_live/honor/common/tier_23",
+      "sha256": "19506850c0ab514c9f9c029de5c5d2af683b58076b4800208765b251f8726587",
+      "size": 7367,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_23/main.png",
+      "bundleName": "rank_live/honor/common/tier_23",
+      "sha256": "5bba052a8151286a5ec49e3005ff92a9bca1e479580b9422f341f35b6682082d",
+      "size": 11281,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_23/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_23",
+      "sha256": "5bba052a8151286a5ec49e3005ff92a9bca1e479580b9422f341f35b6682082d",
+      "size": 11281,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_23/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_23",
+      "sha256": "19506850c0ab514c9f9c029de5c5d2af683b58076b4800208765b251f8726587",
+      "size": 7367,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_24/sub.png",
+      "bundleName": "rank_live/honor/common/tier_24",
+      "sha256": "76b46402cf7253772c8c125033a952e5d8adfcd1d3e6c0de2be0a6696d6d2815",
+      "size": 7340,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_24/main.png",
+      "bundleName": "rank_live/honor/common/tier_24",
+      "sha256": "917a6654d4be6beee2ce49b82f6a53279d593a8776219815fbafe95033f45c80",
+      "size": 11180,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_24/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_24",
+      "sha256": "917a6654d4be6beee2ce49b82f6a53279d593a8776219815fbafe95033f45c80",
+      "size": 11180,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_24/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_24",
+      "sha256": "76b46402cf7253772c8c125033a952e5d8adfcd1d3e6c0de2be0a6696d6d2815",
+      "size": 7340,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_25/main.png",
+      "bundleName": "rank_live/honor/common/tier_25",
+      "sha256": "5601aa30687f3b645ac94569bd66c3e8e5cd7d671cf29269dc75bbcc7e2cdb37",
+      "size": 11380,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/common/tier_25/sub.png",
+      "bundleName": "rank_live/honor/common/tier_25",
+      "sha256": "110bb0c47ff424a552772232950849b2877de7e8c3d37682466d1935a7b08642",
+      "size": 7143,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_25/sub-2.png",
+      "bundleName": "rank_live/honor/common/tier_25",
+      "sha256": "110bb0c47ff424a552772232950849b2877de7e8c3d37682466d1935a7b08642",
+      "size": 7143,
+      "width": 158,
+      "height": 40
+    },
+    {
+      "path": "honor/common/tier_25/main-2.png",
+      "bundleName": "rank_live/honor/common/tier_25",
+      "sha256": "5601aa30687f3b645ac94569bd66c3e8e5cd7d671cf29269dc75bbcc7e2cdb37",
+      "size": 11380,
+      "width": 180,
+      "height": 78
+    },
+    {
+      "path": "honor/season_2022_autumn/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2022_autumn",
+      "sha256": "d62c03e10f8b7a85daa6cec40ac383a76a023f0896901d2487a04a3eedbf45b1",
+      "size": 10467,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2022_autumn/degree_main.png",
+      "bundleName": "rank_live/honor/season_2022_autumn",
+      "sha256": "9883e5cf9e315ce0d94188a95cd4b0c5d4918cba855af6928e4b3e521964194a",
+      "size": 18444,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2022_autumn/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2022_autumn",
+      "sha256": "9883e5cf9e315ce0d94188a95cd4b0c5d4918cba855af6928e4b3e521964194a",
+      "size": 18444,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2022_autumn/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2022_autumn",
+      "sha256": "d62c03e10f8b7a85daa6cec40ac383a76a023f0896901d2487a04a3eedbf45b1",
+      "size": 10467,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2022_summer/degree_main.png",
+      "bundleName": "rank_live/honor/season_2022_summer",
+      "sha256": "42e286b20d1c6f08e4859698305c73f2eee3f5c7572e66cff23ff3cbe1f970cc",
+      "size": 18505,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2022_summer/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2022_summer",
+      "sha256": "bb8e288cdd1b2949b1e3701b2fc039d82af5e0159f4634ec00c7d6e7c1d2d55e",
+      "size": 11441,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2022_summer/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2022_summer",
+      "sha256": "bb8e288cdd1b2949b1e3701b2fc039d82af5e0159f4634ec00c7d6e7c1d2d55e",
+      "size": 11441,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2022_summer/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2022_summer",
+      "sha256": "42e286b20d1c6f08e4859698305c73f2eee3f5c7572e66cff23ff3cbe1f970cc",
+      "size": 18505,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_autumn/degree_main.png",
+      "bundleName": "rank_live/honor/season_2023_autumn",
+      "sha256": "efe6d03740fdc91a1b378449c613ac912b0a1acce14b114123675ecaa01c441b",
+      "size": 17985,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_autumn/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2023_autumn",
+      "sha256": "a58d9c19015dd5d8bbe436e574aff5aff26c01c09eff842d25ccb43ca5188413",
+      "size": 8708,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_autumn/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2023_autumn",
+      "sha256": "efe6d03740fdc91a1b378449c613ac912b0a1acce14b114123675ecaa01c441b",
+      "size": 17985,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_autumn/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2023_autumn",
+      "sha256": "a58d9c19015dd5d8bbe436e574aff5aff26c01c09eff842d25ccb43ca5188413",
+      "size": 8708,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_spring/degree_main.png",
+      "bundleName": "rank_live/honor/season_2023_spring",
+      "sha256": "baae1f9da273d7e57a35cd98c2a05d9055cdb824e7c51d64bcb4c087be718060",
+      "size": 17835,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_spring/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2023_spring",
+      "sha256": "6ef2a202c1332694691a749845293ff0d3f404ddb49bd205006fa3a59bc85d30",
+      "size": 10855,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_spring/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2023_spring",
+      "sha256": "6ef2a202c1332694691a749845293ff0d3f404ddb49bd205006fa3a59bc85d30",
+      "size": 10855,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_spring/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2023_spring",
+      "sha256": "baae1f9da273d7e57a35cd98c2a05d9055cdb824e7c51d64bcb4c087be718060",
+      "size": 17835,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_summer/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2023_summer",
+      "sha256": "9b77fa5f4d3b31d773bd9b170327125bfddc6c197d6b117d3065475b9c1aea4d",
+      "size": 10680,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_summer/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2023_summer",
+      "sha256": "9b77fa5f4d3b31d773bd9b170327125bfddc6c197d6b117d3065475b9c1aea4d",
+      "size": 10680,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_summer/degree_main.png",
+      "bundleName": "rank_live/honor/season_2023_summer",
+      "sha256": "2d178cd5538d2591d3eb2117e27d55b47b726a9c117f6c78377e4932bf07808e",
+      "size": 17792,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_summer/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2023_summer",
+      "sha256": "2d178cd5538d2591d3eb2117e27d55b47b726a9c117f6c78377e4932bf07808e",
+      "size": 17792,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_winter/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2023_winter",
+      "sha256": "ac320e78a462cc84d056c8b60b70549eae52a3f296ca97abebbe61a8a3083af9",
+      "size": 10629,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_winter/degree_main.png",
+      "bundleName": "rank_live/honor/season_2023_winter",
+      "sha256": "07d3f755fab4e839908b0b9595006ef0fcb9883358238c30296448ae147e5848",
+      "size": 17338,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_winter/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2023_winter",
+      "sha256": "ac320e78a462cc84d056c8b60b70549eae52a3f296ca97abebbe61a8a3083af9",
+      "size": 10629,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2023_winter/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2023_winter",
+      "sha256": "07d3f755fab4e839908b0b9595006ef0fcb9883358238c30296448ae147e5848",
+      "size": 17338,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_autumn/degree_main.png",
+      "bundleName": "rank_live/honor/season_2024_autumn",
+      "sha256": "5b6a521fe8eac035e6d5434bcb7662da5eddb1a174dde0d9511fd46f8160c565",
+      "size": 17324,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_autumn/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2024_autumn",
+      "sha256": "157f108e127820b401c2bdca1ae35c9b10060cbe8030850195105f029da87193",
+      "size": 10247,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_autumn/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2024_autumn",
+      "sha256": "157f108e127820b401c2bdca1ae35c9b10060cbe8030850195105f029da87193",
+      "size": 10247,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_autumn/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2024_autumn",
+      "sha256": "5b6a521fe8eac035e6d5434bcb7662da5eddb1a174dde0d9511fd46f8160c565",
+      "size": 17324,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_spring/degree_main.png",
+      "bundleName": "rank_live/honor/season_2024_spring",
+      "sha256": "30dce947f8b6e8af68f106577468e07961848d70c6e8faccde363bb9f94bc992",
+      "size": 18060,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_spring/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2024_spring",
+      "sha256": "e5d119006631fec1b06196a13a3d8180e8cd5c5ef5ffbcc0c5d3fa41994d4e47",
+      "size": 10215,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_spring/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2024_spring",
+      "sha256": "e5d119006631fec1b06196a13a3d8180e8cd5c5ef5ffbcc0c5d3fa41994d4e47",
+      "size": 10215,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_spring/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2024_spring",
+      "sha256": "30dce947f8b6e8af68f106577468e07961848d70c6e8faccde363bb9f94bc992",
+      "size": 18060,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_summer/degree_main.png",
+      "bundleName": "rank_live/honor/season_2024_summer",
+      "sha256": "7dcb6e825170bddd24b3cbc7f42b5b2a4b48aae5e6cdb7d79181252f5600e684",
+      "size": 18517,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_summer/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2024_summer",
+      "sha256": "2f5ec8ad4591bda30c7fe935411270ce9093a8e2f5d7a29b7b18c2ed61de72f0",
+      "size": 11239,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_summer/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2024_summer",
+      "sha256": "7dcb6e825170bddd24b3cbc7f42b5b2a4b48aae5e6cdb7d79181252f5600e684",
+      "size": 18517,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_summer/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2024_summer",
+      "sha256": "2f5ec8ad4591bda30c7fe935411270ce9093a8e2f5d7a29b7b18c2ed61de72f0",
+      "size": 11239,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_winter/degree_main.png",
+      "bundleName": "rank_live/honor/season_2024_winter",
+      "sha256": "036165ec66795ff5a49198af2bb48c36fdb13e98e2fbe01fc749328eb53437c8",
+      "size": 17639,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_winter/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2024_winter",
+      "sha256": "036165ec66795ff5a49198af2bb48c36fdb13e98e2fbe01fc749328eb53437c8",
+      "size": 17639,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_winter/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2024_winter",
+      "sha256": "3aacb221f533971d573abc33bc5b13b520095bc16018e96627c0ec91d9c6365d",
+      "size": 10214,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2024_winter/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2024_winter",
+      "sha256": "3aacb221f533971d573abc33bc5b13b520095bc16018e96627c0ec91d9c6365d",
+      "size": 10214,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_autumn/degree_main.png",
+      "bundleName": "rank_live/honor/season_2025_autumn",
+      "sha256": "9094c562357cc48d9036f33de16bbdf26ac4b5cb049cb5f4142a89d822c8c33a",
+      "size": 20129,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_autumn/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2025_autumn",
+      "sha256": "50231b09cbc9093fb292a4f3e4a3af182cacedfad68357ecdf2c09997a965643",
+      "size": 11175,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_autumn/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2025_autumn",
+      "sha256": "50231b09cbc9093fb292a4f3e4a3af182cacedfad68357ecdf2c09997a965643",
+      "size": 11175,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_autumn/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2025_autumn",
+      "sha256": "9094c562357cc48d9036f33de16bbdf26ac4b5cb049cb5f4142a89d822c8c33a",
+      "size": 20129,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_spring/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2025_spring",
+      "sha256": "9bc87e5ec5eda2907cee88a9295ab30bd447d7ab176563ea4dd54dc12103d524",
+      "size": 10977,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_spring/degree_main.png",
+      "bundleName": "rank_live/honor/season_2025_spring",
+      "sha256": "3577333599df4585ba484010d139bedfecbb5c539e3140fd43ec5b8a624f3ac8",
+      "size": 20021,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_spring/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2025_spring",
+      "sha256": "9bc87e5ec5eda2907cee88a9295ab30bd447d7ab176563ea4dd54dc12103d524",
+      "size": 10977,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_spring/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2025_spring",
+      "sha256": "3577333599df4585ba484010d139bedfecbb5c539e3140fd43ec5b8a624f3ac8",
+      "size": 20021,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_summer/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2025_summer",
+      "sha256": "23934af895b2f235492511be089a35ab973d80bdd04188d6bef434aa6919fbf7",
+      "size": 10923,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_summer/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2025_summer",
+      "sha256": "23934af895b2f235492511be089a35ab973d80bdd04188d6bef434aa6919fbf7",
+      "size": 10923,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_summer/degree_main.png",
+      "bundleName": "rank_live/honor/season_2025_summer",
+      "sha256": "8e017f1c04b8168b8e4a9a122cc54028cb9f0bb912a623bca1b63ad14719be93",
+      "size": 19248,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_summer/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2025_summer",
+      "sha256": "8e017f1c04b8168b8e4a9a122cc54028cb9f0bb912a623bca1b63ad14719be93",
+      "size": 19248,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_winter/degree_main.png",
+      "bundleName": "rank_live/honor/season_2025_winter",
+      "sha256": "b216d6d27aea61445337bb3da0ec618728319937131c70eefcbbaf64ef3e11cb",
+      "size": 18786,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_winter/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2025_winter",
+      "sha256": "31d2a2c244bb1c3f53b5fd66052c919163f5c5e88fe7cad57c5967dc751af1fe",
+      "size": 10555,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_winter/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2025_winter",
+      "sha256": "31d2a2c244bb1c3f53b5fd66052c919163f5c5e88fe7cad57c5967dc751af1fe",
+      "size": 10555,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2025_winter/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2025_winter",
+      "sha256": "b216d6d27aea61445337bb3da0ec618728319937131c70eefcbbaf64ef3e11cb",
+      "size": 18786,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_autumn/degree_main.png",
+      "bundleName": "rank_live/honor/season_2026_autumn",
+      "sha256": "2a230ba3d1a27656a95e6affbe9224e46307b359c6bc4e375f5595073ad77886",
+      "size": 19240,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_autumn/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2026_autumn",
+      "sha256": "2a230ba3d1a27656a95e6affbe9224e46307b359c6bc4e375f5595073ad77886",
+      "size": 19240,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_autumn/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2026_autumn",
+      "sha256": "9d7711edaff47ba46ee06e121f6fb22014b5ba2ef6c31e0bbd680313675e41d2",
+      "size": 10448,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_autumn/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2026_autumn",
+      "sha256": "9d7711edaff47ba46ee06e121f6fb22014b5ba2ef6c31e0bbd680313675e41d2",
+      "size": 10448,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_spring/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2026_spring",
+      "sha256": "ffe000b6e58bf9a8f2f1f40b26d82bad489c8cdab39c213aeae1ea2968684e34",
+      "size": 11064,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_spring/degree_main.png",
+      "bundleName": "rank_live/honor/season_2026_spring",
+      "sha256": "ca054bca7b1f9a6bfffc82c36a026a852f49ec38c9c4fe85b0de30d9959e1985",
+      "size": 19648,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_spring/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2026_spring",
+      "sha256": "ca054bca7b1f9a6bfffc82c36a026a852f49ec38c9c4fe85b0de30d9959e1985",
+      "size": 19648,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_spring/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2026_spring",
+      "sha256": "ffe000b6e58bf9a8f2f1f40b26d82bad489c8cdab39c213aeae1ea2968684e34",
+      "size": 11064,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_summer/degree_main.png",
+      "bundleName": "rank_live/honor/season_2026_summer",
+      "sha256": "fd7fde578669b427a6279cbc6b37ae606c4352d4f0e8367ad5b6eafe733e1710",
+      "size": 19977,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_summer/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2026_summer",
+      "sha256": "62fd3782317703d915871f1334776e18ced43e946b52105967b452f0d0743f90",
+      "size": 11675,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_summer/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2026_summer",
+      "sha256": "62fd3782317703d915871f1334776e18ced43e946b52105967b452f0d0743f90",
+      "size": 11675,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_summer/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2026_summer",
+      "sha256": "fd7fde578669b427a6279cbc6b37ae606c4352d4f0e8367ad5b6eafe733e1710",
+      "size": 19977,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_winter/degree_main.png",
+      "bundleName": "rank_live/honor/season_2026_winter",
+      "sha256": "d14140213c00d9e89f55487ee13fb912c9dca96aeba927c5007762f49eabe878",
+      "size": 19118,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_winter/degree_sub.png",
+      "bundleName": "rank_live/honor/season_2026_winter",
+      "sha256": "91ab863d13323dc515a2ba4aca775d6297d8ee4056e86d6944255ed8b78570eb",
+      "size": 10840,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_winter/degree_sub-2.png",
+      "bundleName": "rank_live/honor/season_2026_winter",
+      "sha256": "91ab863d13323dc515a2ba4aca775d6297d8ee4056e86d6944255ed8b78570eb",
+      "size": 10840,
+      "width": 180,
+      "height": 80
+    },
+    {
+      "path": "honor/season_2026_winter/degree_main-2.png",
+      "bundleName": "rank_live/honor/season_2026_winter",
+      "sha256": "d14140213c00d9e89f55487ee13fb912c9dca96aeba927c5007762f49eabe878",
+      "size": 19118,
+      "width": 380,
+      "height": 80
+    },
+    {
+      "path": "icon/2022_autumn_background/bg.png",
+      "bundleName": "rank_live/icon/2022_autumn_background",
+      "sha256": "79fc5177d98970530aaba9769ab8c0885ad8af8a35fbac1158098a29e4cd6d71",
+      "size": 48000,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2022_autumn_background/bg-2.png",
+      "bundleName": "rank_live/icon/2022_autumn_background",
+      "sha256": "79fc5177d98970530aaba9769ab8c0885ad8af8a35fbac1158098a29e4cd6d71",
+      "size": 48000,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2022_autumn_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2022_autumn_grade_background",
+      "sha256": "79fc5177d98970530aaba9769ab8c0885ad8af8a35fbac1158098a29e4cd6d71",
+      "size": 48000,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2022_autumn_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2022_autumn_grade_background",
+      "sha256": "79fc5177d98970530aaba9769ab8c0885ad8af8a35fbac1158098a29e4cd6d71",
+      "size": 48000,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2022_summer_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2022_summer_grade_background",
+      "sha256": "03a9dae79c8cefde83e3d6afdb21ecdd79f17a2580bad5c6734ac43eb61a8c08",
+      "size": 46478,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2022_summer_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2022_summer_grade_background",
+      "sha256": "03a9dae79c8cefde83e3d6afdb21ecdd79f17a2580bad5c6734ac43eb61a8c08",
+      "size": 46478,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2023_autumn_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2023_autumn_grade_background",
+      "sha256": "8b9bece144b0703cb572691f76ed6242722d17c64f2fe6282de15edbae166c00",
+      "size": 45607,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2023_autumn_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2023_autumn_grade_background",
+      "sha256": "8b9bece144b0703cb572691f76ed6242722d17c64f2fe6282de15edbae166c00",
+      "size": 45607,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2023_spring_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2023_spring_grade_background",
+      "sha256": "7f3218d2ac4f41ecbb5b5ebec3953af6f6a33472f5d487dcbbdd1b51d870c20d",
+      "size": 46360,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2023_spring_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2023_spring_grade_background",
+      "sha256": "7f3218d2ac4f41ecbb5b5ebec3953af6f6a33472f5d487dcbbdd1b51d870c20d",
+      "size": 46360,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2023_summer_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2023_summer_grade_background",
+      "sha256": "29987be73e1d10c3c0ed634ba78216116903eacd17d5f89613ffc6b0a265bd0f",
+      "size": 47053,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2023_summer_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2023_summer_grade_background",
+      "sha256": "29987be73e1d10c3c0ed634ba78216116903eacd17d5f89613ffc6b0a265bd0f",
+      "size": 47053,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2023_winter_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2023_winter_grade_background",
+      "sha256": "285b3d56378c324e9e91438a71fd2a29bcea5ff63a9023069f45b44ee8b115bf",
+      "size": 48406,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2023_winter_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2023_winter_grade_background",
+      "sha256": "285b3d56378c324e9e91438a71fd2a29bcea5ff63a9023069f45b44ee8b115bf",
+      "size": 48406,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_autumn_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2024_autumn_grade_background",
+      "sha256": "26c1ceb177cfb9c1108088e4369d3ac1b4b461268d596733feb3b75ed2267d99",
+      "size": 47019,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_autumn_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2024_autumn_grade_background",
+      "sha256": "26c1ceb177cfb9c1108088e4369d3ac1b4b461268d596733feb3b75ed2267d99",
+      "size": 47019,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_spring_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2024_spring_grade_background",
+      "sha256": "604d2026c6b22cdc3122b8fba26d54f2498f0d6caeaf178b05fce37898f83a85",
+      "size": 48181,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_spring_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2024_spring_grade_background",
+      "sha256": "604d2026c6b22cdc3122b8fba26d54f2498f0d6caeaf178b05fce37898f83a85",
+      "size": 48181,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_summer_background/bg.png",
+      "bundleName": "rank_live/icon/2024_summer_background",
+      "sha256": "e8eebf83f3d20201549a4f150591b16754c0baae8d95b5ff8b8d98b1b3a4b157",
+      "size": 47370,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_summer_background/bg-2.png",
+      "bundleName": "rank_live/icon/2024_summer_background",
+      "sha256": "e8eebf83f3d20201549a4f150591b16754c0baae8d95b5ff8b8d98b1b3a4b157",
+      "size": 47370,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_summer_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2024_summer_grade_background",
+      "sha256": "e8eebf83f3d20201549a4f150591b16754c0baae8d95b5ff8b8d98b1b3a4b157",
+      "size": 47370,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_summer_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2024_summer_grade_background",
+      "sha256": "e8eebf83f3d20201549a4f150591b16754c0baae8d95b5ff8b8d98b1b3a4b157",
+      "size": 47370,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_winter_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2024_winter_grade_background",
+      "sha256": "6b86ad7b000a8e770e9b9ab896220ed5e5553e23dfe7b45766d9900babc83d88",
+      "size": 47827,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2024_winter_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2024_winter_grade_background",
+      "sha256": "6b86ad7b000a8e770e9b9ab896220ed5e5553e23dfe7b45766d9900babc83d88",
+      "size": 47827,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2025_autumn_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2025_autumn_grade_background",
+      "sha256": "8b9bece144b0703cb572691f76ed6242722d17c64f2fe6282de15edbae166c00",
+      "size": 45607,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2025_autumn_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2025_autumn_grade_background",
+      "sha256": "8b9bece144b0703cb572691f76ed6242722d17c64f2fe6282de15edbae166c00",
+      "size": 45607,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2025_spring_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2025_spring_grade_background",
+      "sha256": "7f3218d2ac4f41ecbb5b5ebec3953af6f6a33472f5d487dcbbdd1b51d870c20d",
+      "size": 46360,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2025_spring_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2025_spring_grade_background",
+      "sha256": "7f3218d2ac4f41ecbb5b5ebec3953af6f6a33472f5d487dcbbdd1b51d870c20d",
+      "size": 46360,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2025_summer_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2025_summer_grade_background",
+      "sha256": "29987be73e1d10c3c0ed634ba78216116903eacd17d5f89613ffc6b0a265bd0f",
+      "size": 47053,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2025_summer_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2025_summer_grade_background",
+      "sha256": "29987be73e1d10c3c0ed634ba78216116903eacd17d5f89613ffc6b0a265bd0f",
+      "size": 47053,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2025_winter_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2025_winter_grade_background",
+      "sha256": "285b3d56378c324e9e91438a71fd2a29bcea5ff63a9023069f45b44ee8b115bf",
+      "size": 48406,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2025_winter_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2025_winter_grade_background",
+      "sha256": "285b3d56378c324e9e91438a71fd2a29bcea5ff63a9023069f45b44ee8b115bf",
+      "size": 48406,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2026_autumn_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2026_autumn_grade_background",
+      "sha256": "26c1ceb177cfb9c1108088e4369d3ac1b4b461268d596733feb3b75ed2267d99",
+      "size": 47019,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2026_autumn_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2026_autumn_grade_background",
+      "sha256": "26c1ceb177cfb9c1108088e4369d3ac1b4b461268d596733feb3b75ed2267d99",
+      "size": 47019,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2026_spring_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2026_spring_grade_background",
+      "sha256": "604d2026c6b22cdc3122b8fba26d54f2498f0d6caeaf178b05fce37898f83a85",
+      "size": 48181,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2026_spring_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2026_spring_grade_background",
+      "sha256": "604d2026c6b22cdc3122b8fba26d54f2498f0d6caeaf178b05fce37898f83a85",
+      "size": 48181,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2026_summer_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2026_summer_grade_background",
+      "sha256": "e8eebf83f3d20201549a4f150591b16754c0baae8d95b5ff8b8d98b1b3a4b157",
+      "size": 47370,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2026_summer_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2026_summer_grade_background",
+      "sha256": "e8eebf83f3d20201549a4f150591b16754c0baae8d95b5ff8b8d98b1b3a4b157",
+      "size": 47370,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2026_winter_grade_background/bg.png",
+      "bundleName": "rank_live/icon/2026_winter_grade_background",
+      "sha256": "6b86ad7b000a8e770e9b9ab896220ed5e5553e23dfe7b45766d9900babc83d88",
+      "size": 47827,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/2026_winter_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/2026_winter_grade_background",
+      "sha256": "6b86ad7b000a8e770e9b9ab896220ed5e5553e23dfe7b45766d9900babc83d88",
+      "size": 47827,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_00/main.png",
+      "bundleName": "rank_live/icon/grade_00",
+      "sha256": "92743fc7786c1891df806da5fbaa9acc1549da5ef77539e1c04f641fd843a7d5",
+      "size": 19547,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_00/ef.png",
+      "bundleName": "rank_live/icon/grade_00",
+      "sha256": "84b3f201e060becfdd2b5853671e1ec71d24a202bd8b61fc092e5823e16478ed",
+      "size": 91897,
+      "width": 700,
+      "height": 700
+    },
+    {
+      "path": "icon/grade_01/main.png",
+      "bundleName": "rank_live/icon/grade_01",
+      "sha256": "2d78ed8f01e35f65ed7f82fefe1e6441efe35c67b8c5e3d22200b2f5c3304de7",
+      "size": 76205,
+      "width": 384,
+      "height": 494
+    },
+    {
+      "path": "icon/grade_01/main-2.png",
+      "bundleName": "rank_live/icon/grade_01",
+      "sha256": "92b85b01ad779d2457e07aba90fd039142373fa883e6f72ba7bd07867b1a6c3d",
+      "size": 87980,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_01/word.png",
+      "bundleName": "rank_live/icon/grade_01",
+      "sha256": "640f4b0a121ac6f222c59909559bcd628399d8376bb091c497bbc6e55d8bd18d",
+      "size": 3858,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_01/ef.png",
+      "bundleName": "rank_live/icon/grade_01",
+      "sha256": "deca5c32a47d7483eb7333c5f70e8699e8a77512a5072b97f722f48341052336",
+      "size": 90740,
+      "width": 700,
+      "height": 700
+    },
+    {
+      "path": "icon/grade_01/word-2.png",
+      "bundleName": "rank_live/icon/grade_01",
+      "sha256": "2317b6c97e503143b22dee02bf8f2182bd37f60bafbffd0d0748913c6a6a2650",
+      "size": 5435,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_02/main.png",
+      "bundleName": "rank_live/icon/grade_02",
+      "sha256": "159147df952ba2756e3774b0196d19ad954b042fcc0aacef77dc557ae3173bf2",
+      "size": 90960,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_02/word.png",
+      "bundleName": "rank_live/icon/grade_02",
+      "sha256": "99245fc739510f3b009ae06647c860f37e603025c883cbb327dd6dac178e0fbe",
+      "size": 6499,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_02/ef.png",
+      "bundleName": "rank_live/icon/grade_02",
+      "sha256": "b384a6db08d7827857db2fd4d0216b4c92c7c06ebc280a8c81fad05ccc1674e0",
+      "size": 90178,
+      "width": 700,
+      "height": 700
+    },
+    {
+      "path": "icon/grade_02/word-2.png",
+      "bundleName": "rank_live/icon/grade_02",
+      "sha256": "91328e343a34a9383aaaa3b1bd52dcdf5f237c9db2719d4528197c856092d073",
+      "size": 4839,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_02/main-2.png",
+      "bundleName": "rank_live/icon/grade_02",
+      "sha256": "4975300597b0b40c12421e13da69d7cedf0bc7a6626129eb3a5633586564ffd8",
+      "size": 78548,
+      "width": 384,
+      "height": 494
+    },
+    {
+      "path": "icon/grade_03/ef.png",
+      "bundleName": "rank_live/icon/grade_03",
+      "sha256": "0dabb5b7c2c57ed9cc03ea8dfe03cbb6f3af74a243fd38b48dd3e723def6c16e",
+      "size": 90807,
+      "width": 700,
+      "height": 700
+    },
+    {
+      "path": "icon/grade_03/main.png",
+      "bundleName": "rank_live/icon/grade_03",
+      "sha256": "46576e33431de0d93820ad8154a2843ec3103752115e932b4d5cfa483e10a9f0",
+      "size": 100351,
+      "width": 384,
+      "height": 494
+    },
+    {
+      "path": "icon/grade_03/word.png",
+      "bundleName": "rank_live/icon/grade_03",
+      "sha256": "7d7062af39837df566895e24b1f6222fe1641189924decb026de836a6ddd106c",
+      "size": 4498,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_03/main-2.png",
+      "bundleName": "rank_live/icon/grade_03",
+      "sha256": "5e77fcaab5c71eac9e3b9c5c9321a352f85fbacf698a1ad2cfb570ae7a4234e0",
+      "size": 112436,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_03/word-2.png",
+      "bundleName": "rank_live/icon/grade_03",
+      "sha256": "232af34633bb6571b25d23b18a7004455d3915629794e68453b8e87c8a306fcc",
+      "size": 5959,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_04/word.png",
+      "bundleName": "rank_live/icon/grade_04",
+      "sha256": "6814efaac717ad06544fd5e9eb70f6678138acdf1acb14ba61470a1c4b704e8d",
+      "size": 3009,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_04/ef.png",
+      "bundleName": "rank_live/icon/grade_04",
+      "sha256": "7de50f704d526aa97b33d7e095da73c64bcc14b7a3afc6ecd93e0d79704f4efb",
+      "size": 99274,
+      "width": 700,
+      "height": 700
+    },
+    {
+      "path": "icon/grade_04/main.png",
+      "bundleName": "rank_live/icon/grade_04",
+      "sha256": "3c84ba792e0dd27fcf2c000d8b96cda5d9e457d4ee9c54cb5f002a041884787d",
+      "size": 118685,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_04/main-2.png",
+      "bundleName": "rank_live/icon/grade_04",
+      "sha256": "e7562876c99461d3bdaa528f7f16521c6f3655b04d07610b435b0028913ffe14",
+      "size": 108410,
+      "width": 440,
+      "height": 494
+    },
+    {
+      "path": "icon/grade_04/word-2.png",
+      "bundleName": "rank_live/icon/grade_04",
+      "sha256": "25e0b4bb2334a2eaf191f9c44065c7c0543cfb10eecc3b8b77c83cc9413efad7",
+      "size": 4680,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_05/word.png",
+      "bundleName": "rank_live/icon/grade_05",
+      "sha256": "390a04fe6611ef832b63ecc894b88e19108681b347715b187a48a32d637b9417",
+      "size": 4190,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_05/main.png",
+      "bundleName": "rank_live/icon/grade_05",
+      "sha256": "f96a9f8194a1b12d0df28b1beb0393dedc9d1b380976200fd6bdf83a6f94fb30",
+      "size": 112611,
+      "width": 440,
+      "height": 494
+    },
+    {
+      "path": "icon/grade_05/main-2.png",
+      "bundleName": "rank_live/icon/grade_05",
+      "sha256": "be29a6203a48318b3dd986b953b0cc9105ceefd503170adc9394e6725f6756d5",
+      "size": 122816,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_05/word-2.png",
+      "bundleName": "rank_live/icon/grade_05",
+      "sha256": "9db11c0e4c2187c917399e0db7e7d0851b62dfeed432a96c5b6a65b42d43a086",
+      "size": 5222,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_05/ef.png",
+      "bundleName": "rank_live/icon/grade_05",
+      "sha256": "2f919233be04962ed5c07b947c3d5ff240ee2aeef249d7b1f1837bfe5f3550e5",
+      "size": 98127,
+      "width": 700,
+      "height": 700
+    },
+    {
+      "path": "icon/grade_06/main.png",
+      "bundleName": "rank_live/icon/grade_06",
+      "sha256": "9673cad7537c247c41bf642a003a932f01a005ba007fe29d4e7bf1e3016173a3",
+      "size": 132548,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_06/main-2.png",
+      "bundleName": "rank_live/icon/grade_06",
+      "sha256": "e685f9b2063655938955e562e161e4f4fc6c4374c3af7770690a327f35ed4d08",
+      "size": 122535,
+      "width": 440,
+      "height": 541
+    },
+    {
+      "path": "icon/grade_06/word.png",
+      "bundleName": "rank_live/icon/grade_06",
+      "sha256": "6ce3ee67f52cc266385e82869054ba9555e3313896b1122c54ba5af93d495655",
+      "size": 8335,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_06/ef.png",
+      "bundleName": "rank_live/icon/grade_06",
+      "sha256": "4cc405d50dae069952b1c373f4e2a1446877b9afafc7f11ca10bf137d891cf30",
+      "size": 107551,
+      "width": 700,
+      "height": 700
+    },
+    {
+      "path": "icon/grade_06/word-2.png",
+      "bundleName": "rank_live/icon/grade_06",
+      "sha256": "68121331471eca2451df3d38939d45975f67de29022ad59459bc5771b61d9b98",
+      "size": 6689,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_07/ef.png",
+      "bundleName": "rank_live/icon/grade_07",
+      "sha256": "e19cb23e2ad311e0b8284b09212ae9f8f2202babe983597234aac5034454c09f",
+      "size": 108814,
+      "width": 700,
+      "height": 700
+    },
+    {
+      "path": "icon/grade_07/word.png",
+      "bundleName": "rank_live/icon/grade_07",
+      "sha256": "b18c3dca40f5bfcd9254e77999fc53b3bf14737091dc50295616dd33da6a0931",
+      "size": 7070,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/grade_07/main.png",
+      "bundleName": "rank_live/icon/grade_07",
+      "sha256": "db44b471be7c1156c97a3337ba82a2a50a4e5a26eb91593ef7fbb260c1603005",
+      "size": 138193,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/grade_07/main-2.png",
+      "bundleName": "rank_live/icon/grade_07",
+      "sha256": "9429bd3bf7fd633214fdff9ec55b32ab8d4070d3ba75ce6f3474461b56214fa5",
+      "size": 127653,
+      "width": 447,
+      "height": 523
+    },
+    {
+      "path": "icon/grade_07/word-2.png",
+      "bundleName": "rank_live/icon/grade_07",
+      "sha256": "19d0b100a3bb28089cc981701da6ea6b560f436b55f5b58664a2e6f7d7dbc72d",
+      "size": 5504,
+      "width": 520,
+      "height": 100
+    },
+    {
+      "path": "icon/preseason_001_grade_background/bg.png",
+      "bundleName": "rank_live/icon/preseason_001_grade_background",
+      "sha256": "cf0796f41ef26d4baadaf7afac58978a7e0c0b1bd1beddc6ffc1b32a0f4a1d11",
+      "size": 45746,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/preseason_001_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/preseason_001_grade_background",
+      "sha256": "cf0796f41ef26d4baadaf7afac58978a7e0c0b1bd1beddc6ffc1b32a0f4a1d11",
+      "size": 45746,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/preseason_002_grade_background/bg.png",
+      "bundleName": "rank_live/icon/preseason_002_grade_background",
+      "sha256": "cf0796f41ef26d4baadaf7afac58978a7e0c0b1bd1beddc6ffc1b32a0f4a1d11",
+      "size": 45746,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/preseason_002_grade_background/bg-2.png",
+      "bundleName": "rank_live/icon/preseason_002_grade_background",
+      "sha256": "cf0796f41ef26d4baadaf7afac58978a7e0c0b1bd1beddc6ffc1b32a0f4a1d11",
+      "size": 45746,
+      "width": 600,
+      "height": 600
+    },
+    {
+      "path": "icon/tier_01/main_s.png",
+      "bundleName": "rank_live/icon/tier_01",
+      "sha256": "266a9ae9ca061239fca8ce1f9f43f4a6e1a069dca53fcf2b1f73de8e8496539a",
+      "size": 8813,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_01/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_01",
+      "sha256": "e77ad21290578e230c3777a56b4af058bf94d486f73ea889d2d57b081403163a",
+      "size": 8993,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_02/main_s.png",
+      "bundleName": "rank_live/icon/tier_02",
+      "sha256": "4d89b34a51c961667985d1d8f841a46449d07690402a8d00c5660b38efe8cae0",
+      "size": 9005,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_02/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_02",
+      "sha256": "920eb98b158d0dbcc93c607a21b20d32e3e565971f6b664148db82a02de526b0",
+      "size": 9149,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_03/main_s.png",
+      "bundleName": "rank_live/icon/tier_03",
+      "sha256": "ab6a30604381d516994e2766b8b9a340f81d2b9d56bc524c6817a2015131a4ec",
+      "size": 9112,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_03/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_03",
+      "sha256": "f7972ef9ef7338263bc07ecf31052dc30478f41713b56b025e66d8d92ccfcf7c",
+      "size": 8947,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_04/main_s.png",
+      "bundleName": "rank_live/icon/tier_04",
+      "sha256": "91e99d6a162f2582eebf93eee84726bc5469b6e2abf1c3499cd4806b5c71e01d",
+      "size": 8782,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_04/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_04",
+      "sha256": "c6adb44fd0c86a60d3f01845f037a1facc7c100c26720819508685b0ecd07874",
+      "size": 8590,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_05/main_s.png",
+      "bundleName": "rank_live/icon/tier_05",
+      "sha256": "d72c69eedb6f082fa79f3a1bdea42eee4eca648428846d5d26ac4572d91b257b",
+      "size": 9355,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_05/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_05",
+      "sha256": "2b4f9bb6b32c6a6d60e02d3535141f4337b66b33a64ed79c78fd1a52de21e7db",
+      "size": 9167,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_06/main_s.png",
+      "bundleName": "rank_live/icon/tier_06",
+      "sha256": "f29544e6a62d551689e14e2e5fd166921aeb3bfb05e0b53c0180bde753febbff",
+      "size": 9428,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_06/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_06",
+      "sha256": "a297bde27e595e82235defe74204d988bd3e5ebc047f79b75bb8c565b3966a8e",
+      "size": 9144,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_07/main_s.png",
+      "bundleName": "rank_live/icon/tier_07",
+      "sha256": "f594d44442becf8d9b38bc18ee58e4e914a01d19adbb4cf3e00ee07622916d93",
+      "size": 9406,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_07/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_07",
+      "sha256": "8f006dd1b06207c06058549bb0f75a17cecd068da5ed045663d0766eabf80e2a",
+      "size": 9179,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_08/main_s.png",
+      "bundleName": "rank_live/icon/tier_08",
+      "sha256": "0aa74688d1e5eb66ac3a2308691f94e865780299a63679d7002793feeb086400",
+      "size": 9100,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_08/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_08",
+      "sha256": "e4a71f87371153fb6d95b84e610ea5310ad8f4cf3dcce534d983a7899d788b51",
+      "size": 8876,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_09/main_s.png",
+      "bundleName": "rank_live/icon/tier_09",
+      "sha256": "88a647482afa0eae5ab86a9e8f6892541456633734b79756c82574897d313274",
+      "size": 11031,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_09/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_09",
+      "sha256": "affe22583a9b9557661ee67133d0b92fca4bda8bc1bccefd091562cb44999318",
+      "size": 10867,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_10/main_s.png",
+      "bundleName": "rank_live/icon/tier_10",
+      "sha256": "eb0bcd63f9edf38438d99e67eea3b74a2315986b5d181fd4ead73bbd0a35cc6c",
+      "size": 10244,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_10/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_10",
+      "sha256": "f1e43d7bc189935cc532f859cb5168106f2e9211829f2ff4c58d44a2c7205601",
+      "size": 10386,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_11/main_s.png",
+      "bundleName": "rank_live/icon/tier_11",
+      "sha256": "6bcfc98c4cd7521886f51e0037eb98374d199a5481289d0bb50ce4284bfd1dca",
+      "size": 10476,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_11/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_11",
+      "sha256": "96c6991b254db8d0da9cd25d29742988d83d746bd2e99f64bdb28a946b55188a",
+      "size": 10309,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_12/main_s.png",
+      "bundleName": "rank_live/icon/tier_12",
+      "sha256": "7f545f4b5d802345fb9f9698ebea9e8c969feda670b561de636ff393e404f45c",
+      "size": 10414,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_12/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_12",
+      "sha256": "048098012f86714c2765948313a5630a5433cddb170615aa5e2aba38cc3459e7",
+      "size": 10264,
+      "width": 106,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_13/main_s.png",
+      "bundleName": "rank_live/icon/tier_13",
+      "sha256": "2583a63542d69438695c78ed0e3060f79e0606d4b6767243d8667baa1bef5e74",
+      "size": 12054,
+      "width": 119,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_13/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_13",
+      "sha256": "e41aecb9b78e7c1a58d236ab849795bd196a0ef8410766787b46a6346a0aace0",
+      "size": 12096,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_14/main_s.png",
+      "bundleName": "rank_live/icon/tier_14",
+      "sha256": "52ef3b07d3485535b524bec343da441771ba2b8f47ce9aa1bb7793e8164221de",
+      "size": 11186,
+      "width": 119,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_14/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_14",
+      "sha256": "7b5fb02c8810e3747060e14e4027ba86b00255e18a3fdcc589ee6bfa8728f72f",
+      "size": 11228,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_15/main_s.png",
+      "bundleName": "rank_live/icon/tier_15",
+      "sha256": "ba0a866adbfdcc2a5e8e8929546d90c92eb601e22c9afc54b211e655835d1f62",
+      "size": 11416,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_15/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_15",
+      "sha256": "06f784017b74a8b669bce1a20f45ac42e9dc700e0d1df53acbe9bb1a5e46d8ae",
+      "size": 11394,
+      "width": 119,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_16/main_s.png",
+      "bundleName": "rank_live/icon/tier_16",
+      "sha256": "f7e3986177e308889e783d9de762fb7c06611c5398a3707319400037749997f9",
+      "size": 11159,
+      "width": 119,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_16/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_16",
+      "sha256": "d52994b990c41cf9edf1ee6b6880c0b484ae981bbf4f3caf26e5dc978de7ab68",
+      "size": 11158,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_17/main_s.png",
+      "bundleName": "rank_live/icon/tier_17",
+      "sha256": "98397dd6c911de6c6ef0c62f768e63745856740c8910442293554775bab29725",
+      "size": 12590,
+      "width": 119,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_17/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_17",
+      "sha256": "cdd50fe4b4fc3225ac4a62276aeacb0feed3d92ca9d496b4f1818c425b40ad08",
+      "size": 12649,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_18/main_s.png",
+      "bundleName": "rank_live/icon/tier_18",
+      "sha256": "61cce0ba51bf2a68720724a7f963effc524f39d42f81ef06cc131559c35eb3dc",
+      "size": 11814,
+      "width": 119,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_18/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_18",
+      "sha256": "52736b9f6af2e2fbe60e33c3115fe7986bca84105754fad5ab6d361470460eff",
+      "size": 11802,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_19/main_s.png",
+      "bundleName": "rank_live/icon/tier_19",
+      "sha256": "39b71d7aebee6666679d7359ef82240227deea3588d691835cc086752f48cb04",
+      "size": 12000,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_19/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_19",
+      "sha256": "9e5bc7f48fa6daca134736c90979fefa4f7c65c818ce0623c5352899af99a4d2",
+      "size": 11957,
+      "width": 119,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_20/main_s.png",
+      "bundleName": "rank_live/icon/tier_20",
+      "sha256": "702044f02d47225dd043494995471931dca648286127dddb116fbfdf86607138",
+      "size": 12017,
+      "width": 119,
+      "height": 106
+    },
+    {
+      "path": "icon/tier_20/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_20",
+      "sha256": "bc77a4d9147aa20582a7c9b5edc09645236810c8f1aa9cce5b2c997ea5924184",
+      "size": 12021,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_21/main_s.png",
+      "bundleName": "rank_live/icon/tier_21",
+      "sha256": "289ab5bc72c8919ec6d86277bb1b00840801663acfe3ccef23054fbf528d792e",
+      "size": 13754,
+      "width": 119,
+      "height": 117
+    },
+    {
+      "path": "icon/tier_21/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_21",
+      "sha256": "5c587f2c529c67b2af06e3d17a6ce7d6204b939548c47c91a85f547429fb3fc9",
+      "size": 13680,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_22/main_s.png",
+      "bundleName": "rank_live/icon/tier_22",
+      "sha256": "5609ef778162828b75372bd49126b8643006f985cb399105a0ce1e7a6b36f3a8",
+      "size": 13099,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_22/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_22",
+      "sha256": "7c886704e34f02ab2c358e55468a8e2ac626547d5dd94756c79eed21a3ff044d",
+      "size": 13157,
+      "width": 119,
+      "height": 117
+    },
+    {
+      "path": "icon/tier_23/main_s.png",
+      "bundleName": "rank_live/icon/tier_23",
+      "sha256": "af4afe53c45641cc0028352862c70681eb6f3538dac51c7b678d26428a9001de",
+      "size": 13239,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_23/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_23",
+      "sha256": "4f6396ed4aa98a5026e8843e7d14bea988c607a182e9e26b53887dc38d895369",
+      "size": 13291,
+      "width": 119,
+      "height": 117
+    },
+    {
+      "path": "icon/tier_24/main_s.png",
+      "bundleName": "rank_live/icon/tier_24",
+      "sha256": "b9d5506a98f60bc65f2bb8e05169f177e0ba0c1c5b75092d4cced2f9dbb3cea1",
+      "size": 13166,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_24/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_24",
+      "sha256": "86d9b9cf341dec48e0fde4d7ade677a08b4be36b83e7a2d3fa9d8b4a5a24bf0e",
+      "size": 13240,
+      "width": 119,
+      "height": 117
+    },
+    {
+      "path": "icon/tier_25/main_s.png",
+      "bundleName": "rank_live/icon/tier_25",
+      "sha256": "d2241a727a28dfa3ce1caf39f9028a3bcfeb07b199f8a2ad536f96205bc335db",
+      "size": 15865,
+      "width": 120,
+      "height": 120
+    },
+    {
+      "path": "icon/tier_25/main_s-2.png",
+      "bundleName": "rank_live/icon/tier_25",
+      "sha256": "0f67f340a296b8ccc9540bb8d7ac2b373474e533df4eb61f4649ea50d2173480",
+      "size": 15949,
+      "width": 120,
+      "height": 116
+    },
+    {
+      "path": "logo/2022_autumn/main.png",
+      "bundleName": "rank_live/logo/2022_autumn",
+      "sha256": "a7a85961e427eeeddd39c8eeef0e4fd462a347b67908ab9d4b4e47700399bd8e",
+      "size": 17970,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2022_autumn/main-2.png",
+      "bundleName": "rank_live/logo/2022_autumn",
+      "sha256": "a7a85961e427eeeddd39c8eeef0e4fd462a347b67908ab9d4b4e47700399bd8e",
+      "size": 17970,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2022_summer/main.png",
+      "bundleName": "rank_live/logo/2022_summer",
+      "sha256": "0604cc950c12e620c431cb396e9888ba67c4c7068b66fb25c69c531176c715b2",
+      "size": 18616,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2022_summer/main-2.png",
+      "bundleName": "rank_live/logo/2022_summer",
+      "sha256": "0604cc950c12e620c431cb396e9888ba67c4c7068b66fb25c69c531176c715b2",
+      "size": 18616,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2023_autumn/main.png",
+      "bundleName": "rank_live/logo/2023_autumn",
+      "sha256": "ab751e95cc95fe9067957240e9e72c26a9940be88e4fb1666128e173dbd71c65",
+      "size": 17329,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2023_autumn/main-2.png",
+      "bundleName": "rank_live/logo/2023_autumn",
+      "sha256": "ab751e95cc95fe9067957240e9e72c26a9940be88e4fb1666128e173dbd71c65",
+      "size": 17329,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2023_spring/main.png",
+      "bundleName": "rank_live/logo/2023_spring",
+      "sha256": "0c218c9cab38a5bce17785c8ca646341125442dc4ba0c41c01a520db72365955",
+      "size": 17913,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2023_spring/main-2.png",
+      "bundleName": "rank_live/logo/2023_spring",
+      "sha256": "0c218c9cab38a5bce17785c8ca646341125442dc4ba0c41c01a520db72365955",
+      "size": 17913,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2023_summer/main.png",
+      "bundleName": "rank_live/logo/2023_summer",
+      "sha256": "0ea705b548c31d61925de38c8c8de6e1d6515736d5824dfe3adedc32f2fd901e",
+      "size": 18667,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2023_summer/main-2.png",
+      "bundleName": "rank_live/logo/2023_summer",
+      "sha256": "0ea705b548c31d61925de38c8c8de6e1d6515736d5824dfe3adedc32f2fd901e",
+      "size": 18667,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2023_winter/main.png",
+      "bundleName": "rank_live/logo/2023_winter",
+      "sha256": "f2d2ca957ab5af1943f97d6bbacd85a88421ac9f565ef86c4a2cb7b9ffd166c5",
+      "size": 17548,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2023_winter/main-2.png",
+      "bundleName": "rank_live/logo/2023_winter",
+      "sha256": "f2d2ca957ab5af1943f97d6bbacd85a88421ac9f565ef86c4a2cb7b9ffd166c5",
+      "size": 17548,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2024_autumn/main.png",
+      "bundleName": "rank_live/logo/2024_autumn",
+      "sha256": "f5ffbf3329e0405e97bb714f27625de8d4519c1103b63c2f76189c654e1190d9",
+      "size": 17864,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2024_autumn/main-2.png",
+      "bundleName": "rank_live/logo/2024_autumn",
+      "sha256": "f5ffbf3329e0405e97bb714f27625de8d4519c1103b63c2f76189c654e1190d9",
+      "size": 17864,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2024_spring/main.png",
+      "bundleName": "rank_live/logo/2024_spring",
+      "sha256": "01ea08581a2f6fa847ca053b0bc0f0b53d2be2c8c03f8af235e79595d850669a",
+      "size": 17449,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2024_spring/main-2.png",
+      "bundleName": "rank_live/logo/2024_spring",
+      "sha256": "01ea08581a2f6fa847ca053b0bc0f0b53d2be2c8c03f8af235e79595d850669a",
+      "size": 17449,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2024_summer/main.png",
+      "bundleName": "rank_live/logo/2024_summer",
+      "sha256": "66e45cf4a2e27889f41da37e52b08e401d84d9cfc222657ad2ed6ac515d328bf",
+      "size": 18524,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2024_summer/main-2.png",
+      "bundleName": "rank_live/logo/2024_summer",
+      "sha256": "66e45cf4a2e27889f41da37e52b08e401d84d9cfc222657ad2ed6ac515d328bf",
+      "size": 18524,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2024_winter/main.png",
+      "bundleName": "rank_live/logo/2024_winter",
+      "sha256": "fcdbb5f3a61a08b89684f527fc501bad7d758047b07b5d57dd7424eb9a0d6ea3",
+      "size": 17241,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2024_winter/main-2.png",
+      "bundleName": "rank_live/logo/2024_winter",
+      "sha256": "fcdbb5f3a61a08b89684f527fc501bad7d758047b07b5d57dd7424eb9a0d6ea3",
+      "size": 17241,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2025_autumn/main.png",
+      "bundleName": "rank_live/logo/2025_autumn",
+      "sha256": "96dd396b8eeba65e634aa77043f2e216978b0df78c50d967ef90994f1d040a55",
+      "size": 17421,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2025_autumn/main-2.png",
+      "bundleName": "rank_live/logo/2025_autumn",
+      "sha256": "96dd396b8eeba65e634aa77043f2e216978b0df78c50d967ef90994f1d040a55",
+      "size": 17421,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2025_spring/main.png",
+      "bundleName": "rank_live/logo/2025_spring",
+      "sha256": "c324816a2b40c3d49fc938f7af620219ca39e09992927c7b43e1cb4a4e1de799",
+      "size": 17602,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2025_spring/main-2.png",
+      "bundleName": "rank_live/logo/2025_spring",
+      "sha256": "c324816a2b40c3d49fc938f7af620219ca39e09992927c7b43e1cb4a4e1de799",
+      "size": 17602,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2025_summer/main.png",
+      "bundleName": "rank_live/logo/2025_summer",
+      "sha256": "d6928e32e9e268555f299c56e822fe9a41f672d533be8942f128a09d228ccd31",
+      "size": 17699,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2025_summer/main-2.png",
+      "bundleName": "rank_live/logo/2025_summer",
+      "sha256": "d6928e32e9e268555f299c56e822fe9a41f672d533be8942f128a09d228ccd31",
+      "size": 17699,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2025_winter/main.png",
+      "bundleName": "rank_live/logo/2025_winter",
+      "sha256": "0c066bf0ae9b8feb99eec848662ca3fcc3a8ffc98711c691805c3457bfa194e1",
+      "size": 17575,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2025_winter/main-2.png",
+      "bundleName": "rank_live/logo/2025_winter",
+      "sha256": "0c066bf0ae9b8feb99eec848662ca3fcc3a8ffc98711c691805c3457bfa194e1",
+      "size": 17575,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2026_autumn/main.png",
+      "bundleName": "rank_live/logo/2026_autumn",
+      "sha256": "98deadaf9d6f76b26da1f2a276f63b72e9563b3d00739b1dfc4b58245206e1b8",
+      "size": 17042,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2026_autumn/main-2.png",
+      "bundleName": "rank_live/logo/2026_autumn",
+      "sha256": "98deadaf9d6f76b26da1f2a276f63b72e9563b3d00739b1dfc4b58245206e1b8",
+      "size": 17042,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2026_spring/main.png",
+      "bundleName": "rank_live/logo/2026_spring",
+      "sha256": "595f6199a4dc3967aa4653bfab359cf0cb5c331abe5cabcc2e2636d809332f1d",
+      "size": 17190,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2026_spring/main-2.png",
+      "bundleName": "rank_live/logo/2026_spring",
+      "sha256": "595f6199a4dc3967aa4653bfab359cf0cb5c331abe5cabcc2e2636d809332f1d",
+      "size": 17190,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2026_summer/main.png",
+      "bundleName": "rank_live/logo/2026_summer",
+      "sha256": "4b0be8181a865e072f5c2ee6d747812670663d81efe78c99f8044a3939456fd1",
+      "size": 18687,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2026_summer/main-2.png",
+      "bundleName": "rank_live/logo/2026_summer",
+      "sha256": "4b0be8181a865e072f5c2ee6d747812670663d81efe78c99f8044a3939456fd1",
+      "size": 18687,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2026_winter/main.png",
+      "bundleName": "rank_live/logo/2026_winter",
+      "sha256": "cbc4fb2600f8c3170cc6bc0dcc0640bb71c22007356181a92c734b686a27229c",
+      "size": 17313,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/2026_winter/main-2.png",
+      "bundleName": "rank_live/logo/2026_winter",
+      "sha256": "cbc4fb2600f8c3170cc6bc0dcc0640bb71c22007356181a92c734b686a27229c",
+      "size": 17313,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/preseason_001/main.png",
+      "bundleName": "rank_live/logo/preseason_001",
+      "sha256": "79a4f9934fe2fec3eadff7d582953cfcccbf4d8b0804298454c00b1519181e2e",
+      "size": 17225,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/preseason_001/main-2.png",
+      "bundleName": "rank_live/logo/preseason_001",
+      "sha256": "79a4f9934fe2fec3eadff7d582953cfcccbf4d8b0804298454c00b1519181e2e",
+      "size": 17225,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/preseason_002/main.png",
+      "bundleName": "rank_live/logo/preseason_002",
+      "sha256": "5af5d676c5eba0ee2be8ffd538367df2f75509f42135ee2dc0ac9d94981c9fe9",
+      "size": 17090,
+      "width": 600,
+      "height": 100
+    },
+    {
+      "path": "logo/preseason_002/main-2.png",
+      "bundleName": "rank_live/logo/preseason_002",
+      "sha256": "5af5d676c5eba0ee2be8ffd538367df2f75509f42135ee2dc0ac9d94981c9fe9",
+      "size": 17090,
+      "width": 600,
+      "height": 100
+    }
+  ],
+  "bundles": [
+    {
+      "path": "bundles/rank_live/honor/common/tier_01",
+      "bundleName": "rank_live/honor/common/tier_01",
+      "sha256": "f0d29f47f76015cd230cc3aedc9213049d20050eda5d96a1eac19bdc791fb205",
+      "size": 13138
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_02",
+      "bundleName": "rank_live/honor/common/tier_02",
+      "sha256": "ccc218a36bc3b5521febb23af34671f1de96950020b5679efe3ff604b3442a71",
+      "size": 13355
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_03",
+      "bundleName": "rank_live/honor/common/tier_03",
+      "sha256": "33a18e1f97f1d79e08a7f0d036a138fb1fd508276531e2f813cc08d4bbe6468c",
+      "size": 13346
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_04",
+      "bundleName": "rank_live/honor/common/tier_04",
+      "sha256": "9e83a1612aedaf1c78c20ad54d8f154c170848e704d4d1e3351bb9cfdd0d59b7",
+      "size": 13060
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_05",
+      "bundleName": "rank_live/honor/common/tier_05",
+      "sha256": "75e7569c781cfc68761bb2dff144d80cffd40c302e101a58b1aaddc9c83e2525",
+      "size": 14343
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_06",
+      "bundleName": "rank_live/honor/common/tier_06",
+      "sha256": "3aaa7be66332ac4308949430447f7b0b055ceaab967a4cdcf8acb99078976add",
+      "size": 14436
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_07",
+      "bundleName": "rank_live/honor/common/tier_07",
+      "sha256": "27af5c64d1cc5cc50f43872d78b9c5c4f8d37608443f3091f4d250f1f1cb4e9e",
+      "size": 14342
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_08",
+      "bundleName": "rank_live/honor/common/tier_08",
+      "sha256": "93430557d0c63dd2055dc82482bcd33334ac0b4f95df45f1fead1bd3543090d9",
+      "size": 14053
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_09",
+      "bundleName": "rank_live/honor/common/tier_09",
+      "sha256": "6bdcd8e9390c467aaae8abcaf09ce9fe30d0cb661cfc836d5825aba0b576242c",
+      "size": 15899
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_10",
+      "bundleName": "rank_live/honor/common/tier_10",
+      "sha256": "55443a103a0768ba2b12215c04fbbc62f2e93174c3caaff58cfb2e245540f2a6",
+      "size": 15503
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_11",
+      "bundleName": "rank_live/honor/common/tier_11",
+      "sha256": "6e850f1c78738062e2b926105185a107c8e38f6565150bf24f44670e86c1780e",
+      "size": 15602
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_12",
+      "bundleName": "rank_live/honor/common/tier_12",
+      "sha256": "c7665afd9ce90d0da2b18492d91d061ac5e24dc6825ab3e7d924e412059c0674",
+      "size": 15380
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_13",
+      "bundleName": "rank_live/honor/common/tier_13",
+      "sha256": "cfdeb45bab50a8884797fd30e7441e6007111975b94ef5556ad72ced85613fca",
+      "size": 16921
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_14",
+      "bundleName": "rank_live/honor/common/tier_14",
+      "sha256": "0e89b0f7f343d2a21e9f9d2d44e0ae35dec4bf0e56a772ec8bb21a2c9081d009",
+      "size": 16347
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_15",
+      "bundleName": "rank_live/honor/common/tier_15",
+      "sha256": "5f37fd9d909bd292b71f8a543f0eff303964380d119a77a5dfb815318cbd089e",
+      "size": 16442
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_16",
+      "bundleName": "rank_live/honor/common/tier_16",
+      "sha256": "53d18241272e857f1e97db80ae7489eebd028426a357e34703697162b8be37cb",
+      "size": 16113
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_17",
+      "bundleName": "rank_live/honor/common/tier_17",
+      "sha256": "505e0668aa337189d2fbaa146604668a717030dd56ff1bb5f868e882a3418de8",
+      "size": 17864
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_18",
+      "bundleName": "rank_live/honor/common/tier_18",
+      "sha256": "cad663c2a2ac2112de1fa7c2679f01b509af8f6f62dc7b54e312798273479132",
+      "size": 17601
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_19",
+      "bundleName": "rank_live/honor/common/tier_19",
+      "sha256": "c3d8d9c73f7199114cb16c41cf46d532cfb20cc5184569b06d2c013b9345eb6e",
+      "size": 17838
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_20",
+      "bundleName": "rank_live/honor/common/tier_20",
+      "sha256": "906cb7825356555efa2a846614d1b297eee029c76f442530cb3d43d948f0dbe3",
+      "size": 17640
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_21",
+      "bundleName": "rank_live/honor/common/tier_21",
+      "sha256": "42a2abda23d59ffcf7fefcc7d9eaa6ae2148dccf5edc112880b45e9bbbac8b75",
+      "size": 22850
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_22",
+      "bundleName": "rank_live/honor/common/tier_22",
+      "sha256": "3298d2bc1febb92eb06e23a4fccb423e9ec8a853fffdfccb20544f8cb824418c",
+      "size": 22802
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_23",
+      "bundleName": "rank_live/honor/common/tier_23",
+      "sha256": "7dcef156b829bf79c3bbdecb9b0ff9370ef3abef964cd5af291cc21c369f9b2b",
+      "size": 22936
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_24",
+      "bundleName": "rank_live/honor/common/tier_24",
+      "sha256": "d870fb5cbd45dc81e112a53ec728dbb096b47c222e950c0d79008045c5ce13e3",
+      "size": 22849
+    },
+    {
+      "path": "bundles/rank_live/honor/common/tier_25",
+      "bundleName": "rank_live/honor/common/tier_25",
+      "sha256": "44a8b6ad5c08702fb9a92f9fa61d7ce55d35ddc172602b899d58805d0309a0fb",
+      "size": 22670
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2022_autumn",
+      "bundleName": "rank_live/honor/season_2022_autumn",
+      "sha256": "d55950def5483d612195219fcc71749812cf1cf485f1d4b3a1b2aeb2ec4bc006",
+      "size": 14978
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2022_summer",
+      "bundleName": "rank_live/honor/season_2022_summer",
+      "sha256": "a247fb5b4cf81f589b792b572f9b5cc947812cbb0f39a017f6e412b2c87fba07",
+      "size": 14721
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2023_autumn",
+      "bundleName": "rank_live/honor/season_2023_autumn",
+      "sha256": "51a8cb8392f1b852ce79bae229eb1a349072b59660b5de060b3a3ac93ff746de",
+      "size": 14144
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2023_spring",
+      "bundleName": "rank_live/honor/season_2023_spring",
+      "sha256": "7f2810f43b7684be8177c1721338aad300ede36e0d56fa5a95fc4955e20e27e1",
+      "size": 14677
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2023_summer",
+      "bundleName": "rank_live/honor/season_2023_summer",
+      "sha256": "de407d103e6d3f8360f9e6fadbf786c97fc773881ccf84fee6f94782d8b87675",
+      "size": 14686
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2023_winter",
+      "bundleName": "rank_live/honor/season_2023_winter",
+      "sha256": "4b0deeb5de32fce7b2161eab637f0fa6040cf51223bad2a2fa71b6e8173b17f9",
+      "size": 14955
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2024_autumn",
+      "bundleName": "rank_live/honor/season_2024_autumn",
+      "sha256": "638e724bd8825f2ab629ca6fb4405016c389ec95a64053296cdeb149662c7cb8",
+      "size": 14888
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2024_spring",
+      "bundleName": "rank_live/honor/season_2024_spring",
+      "sha256": "a467692c6aaa153117b920f3142594eeacb5338e69218addd0af408def21ca79",
+      "size": 14705
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2024_summer",
+      "bundleName": "rank_live/honor/season_2024_summer",
+      "sha256": "051490b7ddf2d8bb3b14112e0838836ae4b3e20c44c6020223450903751b069d",
+      "size": 14431
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2024_winter",
+      "bundleName": "rank_live/honor/season_2024_winter",
+      "sha256": "b843fbf610b2c9c41185ddb5784233008fbfe5133f6c87e8655af03e4684ff66",
+      "size": 14760
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2025_autumn",
+      "bundleName": "rank_live/honor/season_2025_autumn",
+      "sha256": "3f5f02510960cc1298c8eb924c6e6e9485e57411648bd344971b5dc35878bf34",
+      "size": 15354
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2025_spring",
+      "bundleName": "rank_live/honor/season_2025_spring",
+      "sha256": "627d4b2e03777b27f7344a061b834f682ee535929b6ee65a2c0b19d4d2169bf3",
+      "size": 15137
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2025_summer",
+      "bundleName": "rank_live/honor/season_2025_summer",
+      "sha256": "2275bc5ccf28cf097461468a293efaeca433e5257cc1c058c9f3c6d4db1d6f41",
+      "size": 14712
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2025_winter",
+      "bundleName": "rank_live/honor/season_2025_winter",
+      "sha256": "568ca9b4a6cabaf84a62ff5dd4f589bda0f7d8c440f7d35aa172e737cb34ec21",
+      "size": 15128
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2026_autumn",
+      "bundleName": "rank_live/honor/season_2026_autumn",
+      "sha256": "c8de0e336528517ddbb206f3bd08e6c1ce7d1f8e49f4beaceab35fbd8cc744dd",
+      "size": 15156
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2026_spring",
+      "bundleName": "rank_live/honor/season_2026_spring",
+      "sha256": "0b52b61e60788b6f8dcffe837633b71f5aa9e9a12c996be001b6b7969d0742e8",
+      "size": 15235
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2026_summer",
+      "bundleName": "rank_live/honor/season_2026_summer",
+      "sha256": "3b90f14b8c9982b6326a9cd3b477a79fb12016930b5a10a5a105b143d1bc9254",
+      "size": 14753
+    },
+    {
+      "path": "bundles/rank_live/honor/season_2026_winter",
+      "bundleName": "rank_live/honor/season_2026_winter",
+      "sha256": "7368da45a7f7e27a4e841a881f044d40d75d177060fae30e5eefab85dfcec3f3",
+      "size": 15175
+    },
+    {
+      "path": "bundles/rank_live/icon/2022_autumn_background",
+      "bundleName": "rank_live/icon/2022_autumn_background",
+      "sha256": "1dfe03fa883efae8e619b5ab19123584187619cf2d42416d8ee6acfd25daa0e6",
+      "size": 23577
+    },
+    {
+      "path": "bundles/rank_live/icon/2022_autumn_grade_background",
+      "bundleName": "rank_live/icon/2022_autumn_grade_background",
+      "sha256": "79c3f2a0f2c8f18d60077691d702709bbb149d55476711e97f4b092b8e1f5588",
+      "size": 23576
+    },
+    {
+      "path": "bundles/rank_live/icon/2022_summer_grade_background",
+      "bundleName": "rank_live/icon/2022_summer_grade_background",
+      "sha256": "e9aea22aa8e3375d67e57f6e349e8383bb8a62e5a0322912b2a22dde8c7aa7ec",
+      "size": 23674
+    },
+    {
+      "path": "bundles/rank_live/icon/2023_autumn_grade_background",
+      "bundleName": "rank_live/icon/2023_autumn_grade_background",
+      "sha256": "6768092d9d460bb3bf3bc81e46240e38583bee065ab54889067506dde8c2c0a3",
+      "size": 22987
+    },
+    {
+      "path": "bundles/rank_live/icon/2023_spring_grade_background",
+      "bundleName": "rank_live/icon/2023_spring_grade_background",
+      "sha256": "c7a8822caa9f0b1eb49e6cd66c1e79f51db42753951543e1043123d2ad8d2178",
+      "size": 22270
+    },
+    {
+      "path": "bundles/rank_live/icon/2023_summer_grade_background",
+      "bundleName": "rank_live/icon/2023_summer_grade_background",
+      "sha256": "43745a826d05f13927464a3326a9bdbe0e01bedcce77141fa803a3a50be2aee7",
+      "size": 23950
+    },
+    {
+      "path": "bundles/rank_live/icon/2023_winter_grade_background",
+      "bundleName": "rank_live/icon/2023_winter_grade_background",
+      "sha256": "85e437493add8b761f60d34f5e85678083576cd0f14ad00eb5f8e8448a475b46",
+      "size": 23264
+    },
+    {
+      "path": "bundles/rank_live/icon/2024_autumn_grade_background",
+      "bundleName": "rank_live/icon/2024_autumn_grade_background",
+      "sha256": "de0dcca9a331d28e3e37b8f0e4a3b1491a38513cbf764df1d9a77197a2039185",
+      "size": 23395
+    },
+    {
+      "path": "bundles/rank_live/icon/2024_spring_grade_background",
+      "bundleName": "rank_live/icon/2024_spring_grade_background",
+      "sha256": "2874a0ded273008bb3fb3661a72437295242a2ef16c9b6b604f5ed494152fd22",
+      "size": 24143
+    },
+    {
+      "path": "bundles/rank_live/icon/2024_summer_background",
+      "bundleName": "rank_live/icon/2024_summer_background",
+      "sha256": "eb97a47693b432e71346df0411b40cb4fb45a5611bb126b755e94eacd7a9996f",
+      "size": 23925
+    },
+    {
+      "path": "bundles/rank_live/icon/2024_summer_grade_background",
+      "bundleName": "rank_live/icon/2024_summer_grade_background",
+      "sha256": "dc61aec9ba6a57dc4b191c564ef636cbeb9607e1578e3e98d27adb0e4455da6c",
+      "size": 23917
+    },
+    {
+      "path": "bundles/rank_live/icon/2024_winter_grade_background",
+      "bundleName": "rank_live/icon/2024_winter_grade_background",
+      "sha256": "c0f4b0a42fa445b56bfc0f76e0941c339de95c912ab378822b49b136560b975a",
+      "size": 23154
+    },
+    {
+      "path": "bundles/rank_live/icon/2025_autumn_grade_background",
+      "bundleName": "rank_live/icon/2025_autumn_grade_background",
+      "sha256": "8ed26d3f60f3277805530d9ecbd9a043a4991aa785957117501fc22a7be4311c",
+      "size": 22986
+    },
+    {
+      "path": "bundles/rank_live/icon/2025_spring_grade_background",
+      "bundleName": "rank_live/icon/2025_spring_grade_background",
+      "sha256": "4ac694ebc2098a3dde485edda2778f47087fcdab457f8dd4ecba7934b66a23cc",
+      "size": 22285
+    },
+    {
+      "path": "bundles/rank_live/icon/2025_summer_grade_background",
+      "bundleName": "rank_live/icon/2025_summer_grade_background",
+      "sha256": "6fb4fcbac1f79845e8212ec7eb4651bf550e83a67af4b5d59172f55db14ebd04",
+      "size": 23960
+    },
+    {
+      "path": "bundles/rank_live/icon/2025_winter_grade_background",
+      "bundleName": "rank_live/icon/2025_winter_grade_background",
+      "sha256": "d6a9407c11554cdd7fbc4a95c25d077b609e915ab2363070e14631bb919e9945",
+      "size": 23278
+    },
+    {
+      "path": "bundles/rank_live/icon/2026_autumn_grade_background",
+      "bundleName": "rank_live/icon/2026_autumn_grade_background",
+      "sha256": "4565adcea0b035335d0d297c73128b4bd3a0be99bf6847d92a7b2903723b3d1f",
+      "size": 23386
+    },
+    {
+      "path": "bundles/rank_live/icon/2026_spring_grade_background",
+      "bundleName": "rank_live/icon/2026_spring_grade_background",
+      "sha256": "9754bbe5572f2cc2f8cab7d61bd15a7c3d7d32708c963897816c1dc6c6bde940",
+      "size": 24143
+    },
+    {
+      "path": "bundles/rank_live/icon/2026_summer_grade_background",
+      "bundleName": "rank_live/icon/2026_summer_grade_background",
+      "sha256": "c142c54aa7df23c90a06e0243ecba029158cce9b91e05840bf66ebadc2919b79",
+      "size": 23916
+    },
+    {
+      "path": "bundles/rank_live/icon/2026_winter_grade_background",
+      "bundleName": "rank_live/icon/2026_winter_grade_background",
+      "sha256": "422ad2c8bc04313ad97567e381d187315673e97a084e59bc46f869a9a69c248b",
+      "size": 23162
+    },
+    {
+      "path": "bundles/rank_live/icon/grade_00",
+      "bundleName": "rank_live/icon/grade_00",
+      "sha256": "0a7540f502ee4bc5e15d80e8d579ca1a82a3c19dc86375b5c7b84a8d999eb9e4",
+      "size": 52651
+    },
+    {
+      "path": "bundles/rank_live/icon/grade_01",
+      "bundleName": "rank_live/icon/grade_01",
+      "sha256": "46c11c5646d31b1226da9d5dabaf27c585c157a76a7685af0f25487c92c2c9a7",
+      "size": 93436
+    },
+    {
+      "path": "bundles/rank_live/icon/grade_02",
+      "bundleName": "rank_live/icon/grade_02",
+      "sha256": "1680b0101467c57c15776ef2ba59d862ac91f1667b20e3051364319f8ebde739",
+      "size": 96463
+    },
+    {
+      "path": "bundles/rank_live/icon/grade_03",
+      "bundleName": "rank_live/icon/grade_03",
+      "sha256": "0d11b39b9bf2dbb0e86d462a09dba2fc7879d623741b5fb23d0df34d12216b82",
+      "size": 108403
+    },
+    {
+      "path": "bundles/rank_live/icon/grade_04",
+      "bundleName": "rank_live/icon/grade_04",
+      "sha256": "5ebe7f19fc7eb41177a1ea0c4c3fe4c3b919ded9e1af6f6edc6e1baca4178263",
+      "size": 114357
+    },
+    {
+      "path": "bundles/rank_live/icon/grade_05",
+      "bundleName": "rank_live/icon/grade_05",
+      "sha256": "859d1c85d22f8d755ba8ae7e4c0f3fe7da3ee7ea1a5bf983350d41e6aac0f20d",
+      "size": 119694
+    },
+    {
+      "path": "bundles/rank_live/icon/grade_06",
+      "bundleName": "rank_live/icon/grade_06",
+      "sha256": "1b468520185f304f24c6a2bb733eee0f70f127174eaac720ce1ad0c261a30918",
+      "size": 133857
+    },
+    {
+      "path": "bundles/rank_live/icon/grade_07",
+      "bundleName": "rank_live/icon/grade_07",
+      "sha256": "32a94a352680635ca86f788c5c68c39abbe94d2ded6ae6893b0d87f4c8629977",
+      "size": 130709
+    },
+    {
+      "path": "bundles/rank_live/icon/preseason_001_grade_background",
+      "bundleName": "rank_live/icon/preseason_001_grade_background",
+      "sha256": "208a7bd362eb8374b469eabaa2b21a1ba0a2564ff69e1003897b4e12cf1d509f",
+      "size": 22389
+    },
+    {
+      "path": "bundles/rank_live/icon/preseason_002_grade_background",
+      "bundleName": "rank_live/icon/preseason_002_grade_background",
+      "sha256": "e840d23d22b073e3b2fe5aa578cbf91ff361b388c9acc6f0c16c0480fae502ad",
+      "size": 34465
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_01",
+      "bundleName": "rank_live/icon/tier_01",
+      "sha256": "7f293714e2cb35c98f3b71c74358338c355be8525b002174bb1480512883e33a",
+      "size": 8516
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_02",
+      "bundleName": "rank_live/icon/tier_02",
+      "sha256": "34ee80982334c0033224f86779fae09e21193bacfd8531fed565c8d069b4ccb6",
+      "size": 8566
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_03",
+      "bundleName": "rank_live/icon/tier_03",
+      "sha256": "c293a32a4ca4ca138bdd6bd3dc822879d27d2778e5fe11df98afff58b3e87ece",
+      "size": 8536
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_04",
+      "bundleName": "rank_live/icon/tier_04",
+      "sha256": "6a829fd9c7041cdd2933c9fece75f78e4943bbb1d0b6fc6dd5d55b62e3f81a28",
+      "size": 8433
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_05",
+      "bundleName": "rank_live/icon/tier_05",
+      "sha256": "33d2b13f0eb297bfdd31264e118504c8bdd733a8db88f962dc55f829f4a89447",
+      "size": 8602
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_06",
+      "bundleName": "rank_live/icon/tier_06",
+      "sha256": "bf357e51f0d27ce49a1940174ffdfd791d031145da614ae2410cf79b02759fda",
+      "size": 8537
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_07",
+      "bundleName": "rank_live/icon/tier_07",
+      "sha256": "c46260be4fb6c345cbf8145af2c4c4b805d64cc8d7b9737d4478093c3b5b7985",
+      "size": 8520
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_08",
+      "bundleName": "rank_live/icon/tier_08",
+      "sha256": "464df40074a369f1bb56a575f20ff860d097d2b3d72a81e17b73e1c930030753",
+      "size": 8466
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_09",
+      "bundleName": "rank_live/icon/tier_09",
+      "sha256": "ad3655b40dc6de0189a0a5fe9779129fb29f9166e7a93ae84d71143f466b77cf",
+      "size": 9042
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_10",
+      "bundleName": "rank_live/icon/tier_10",
+      "sha256": "71f509c05b028249b8029e70e94a0dc4a97f47b622e6a4aced21e2ff908da379",
+      "size": 8725
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_11",
+      "bundleName": "rank_live/icon/tier_11",
+      "sha256": "582173ba350a23c4964db3983583d86f97c97fa8aa86264c826991bf63999bfd",
+      "size": 8792
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_12",
+      "bundleName": "rank_live/icon/tier_12",
+      "sha256": "81c80b8a697e3df200bf42de88ed80cbf677636ddc89e35fb5d8d10d7988e923",
+      "size": 8761
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_13",
+      "bundleName": "rank_live/icon/tier_13",
+      "sha256": "497edb2346573da5e4799de717666cf7f6d93dff0f53bca653785e4a861a203a",
+      "size": 9734
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_14",
+      "bundleName": "rank_live/icon/tier_14",
+      "sha256": "63b0ed4148a4c02ca8b0f03f374c5591b47cf7773e60d1b4e1163321fcbd75b7",
+      "size": 9443
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_15",
+      "bundleName": "rank_live/icon/tier_15",
+      "sha256": "2f6447b4ce21bb53bc1ffe44fe315e2e4ec98b0672a667efb57a2ba2d24932a4",
+      "size": 9530
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_16",
+      "bundleName": "rank_live/icon/tier_16",
+      "sha256": "ab77d393221b8690622d05e46bf38aa5101222ff3599416e3a471e7e003092cf",
+      "size": 9485
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_17",
+      "bundleName": "rank_live/icon/tier_17",
+      "sha256": "3a717e7cd3154a7ccca4f8558f4e0194b62d7b35b942e83c23f4c12ca83f913a",
+      "size": 10046
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_18",
+      "bundleName": "rank_live/icon/tier_18",
+      "sha256": "dac2e94fa80d4b87915413cb69cf9f705d04e55cf2402af6974bb721f6bf65e1",
+      "size": 9908
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_19",
+      "bundleName": "rank_live/icon/tier_19",
+      "sha256": "a88cb8bc20e1ff8f664eb8350d0ad6dcb34888937a31dbe7ea41c85b4f1d8a2d",
+      "size": 9937
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_20",
+      "bundleName": "rank_live/icon/tier_20",
+      "sha256": "e4e2eedcb86562ff0bb4129cb29d4e26040d307022d6d98d1e50d3b9df4294bf",
+      "size": 9943
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_21",
+      "bundleName": "rank_live/icon/tier_21",
+      "sha256": "3608039ff657917c94dab109a9127772b29957fef3e50462bd7d44fb9715cf5f",
+      "size": 10562
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_22",
+      "bundleName": "rank_live/icon/tier_22",
+      "sha256": "967fae8c079b2f24d3ce74241bbfffff1749219cb1e54ad19ac07faf6e6014ad",
+      "size": 10447
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_23",
+      "bundleName": "rank_live/icon/tier_23",
+      "sha256": "8c9b61b7242d1aac1f602130a832c670367502257006d11e26a791605bcd0d5d",
+      "size": 10492
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_24",
+      "bundleName": "rank_live/icon/tier_24",
+      "sha256": "2b8100ba46b48086992e9f8272527b1ea3c9b26b8f4bd85c77c2d74ad058d2e2",
+      "size": 10507
+    },
+    {
+      "path": "bundles/rank_live/icon/tier_25",
+      "bundleName": "rank_live/icon/tier_25",
+      "sha256": "02c54eae20db02da0061e1d054191146b2a0d11a1d629a1a1d9fb380835efbaa",
+      "size": 11107
+    },
+    {
+      "path": "bundles/rank_live/logo/2022_autumn",
+      "bundleName": "rank_live/logo/2022_autumn",
+      "sha256": "74b4e1ba0190bc079e2c1273cbcb03d2b74cff894a41fc30294f116c908b7ee1",
+      "size": 10903
+    },
+    {
+      "path": "bundles/rank_live/logo/2022_summer",
+      "bundleName": "rank_live/logo/2022_summer",
+      "sha256": "27fce7395f236685d6a8898708aa6571679f210148d2e13aa971fcd5dcb13912",
+      "size": 10735
+    },
+    {
+      "path": "bundles/rank_live/logo/2023_autumn",
+      "bundleName": "rank_live/logo/2023_autumn",
+      "sha256": "5ec2155374e02775d6985fce835fa58c5ee3e685c503d9b5e5934381357274b4",
+      "size": 10693
+    },
+    {
+      "path": "bundles/rank_live/logo/2023_spring",
+      "bundleName": "rank_live/logo/2023_spring",
+      "sha256": "4079a687bac223607a654858cf6743dc937e349fc17758f4f80957324607183a",
+      "size": 10736
+    },
+    {
+      "path": "bundles/rank_live/logo/2023_summer",
+      "bundleName": "rank_live/logo/2023_summer",
+      "sha256": "3d90671eedf13a601db98816192aba9c601635846860a78a880a0f1c7d2fb08b",
+      "size": 10776
+    },
+    {
+      "path": "bundles/rank_live/logo/2023_winter",
+      "bundleName": "rank_live/logo/2023_winter",
+      "sha256": "666947e584693c8215066d6e881355e78faac72710f145813e108ffcf3854167",
+      "size": 10751
+    },
+    {
+      "path": "bundles/rank_live/logo/2024_autumn",
+      "bundleName": "rank_live/logo/2024_autumn",
+      "sha256": "3949ba029a390727b4ce36cdf68806bef481f110456a813bb6cb1bdd1637f466",
+      "size": 10905
+    },
+    {
+      "path": "bundles/rank_live/logo/2024_spring",
+      "bundleName": "rank_live/logo/2024_spring",
+      "sha256": "c119ea57a619a0e5f0f454feeede17788b251a6558fa609d1600dd126b8686dd",
+      "size": 10790
+    },
+    {
+      "path": "bundles/rank_live/logo/2024_summer",
+      "bundleName": "rank_live/logo/2024_summer",
+      "sha256": "31e9e0eb96a69ac8368170b1d37ce061b151e2da0d96ae046758fb2549769d43",
+      "size": 10756
+    },
+    {
+      "path": "bundles/rank_live/logo/2024_winter",
+      "bundleName": "rank_live/logo/2024_winter",
+      "sha256": "23d7e2ca47aa6e48de6686408b79c8e5a8ef32c0099d8604a6ffae26fd6ff3cc",
+      "size": 10642
+    },
+    {
+      "path": "bundles/rank_live/logo/2025_autumn",
+      "bundleName": "rank_live/logo/2025_autumn",
+      "sha256": "cb0ac34733304ae2e1792ff87b75b7fb3a796b5d46d37e0d5504da8430db888c",
+      "size": 10590
+    },
+    {
+      "path": "bundles/rank_live/logo/2025_spring",
+      "bundleName": "rank_live/logo/2025_spring",
+      "sha256": "9285ace66867155d652c208853c5b6b4fab1d60194d799fa4f39b20c2ab44e0f",
+      "size": 10532
+    },
+    {
+      "path": "bundles/rank_live/logo/2025_summer",
+      "bundleName": "rank_live/logo/2025_summer",
+      "sha256": "424ab88e095985444cf6ebe6aa69445e0daf37f9c0259293d4d74f34b6f96a7d",
+      "size": 10525
+    },
+    {
+      "path": "bundles/rank_live/logo/2025_winter",
+      "bundleName": "rank_live/logo/2025_winter",
+      "sha256": "1a4e606e2b66f05552d1d43ea6c9ab46967cbd994c90fb842ec642d882a40216",
+      "size": 10701
+    },
+    {
+      "path": "bundles/rank_live/logo/2026_autumn",
+      "bundleName": "rank_live/logo/2026_autumn",
+      "sha256": "f0f2236e746f81e138bb99038a9279c4df60ad5cca08ac89c3364b4ffbbab536",
+      "size": 10582
+    },
+    {
+      "path": "bundles/rank_live/logo/2026_spring",
+      "bundleName": "rank_live/logo/2026_spring",
+      "sha256": "bb34beb85f28289b7487e366144bdffb06380e2c95b1ae5e872aeefafcbe41ca",
+      "size": 10510
+    },
+    {
+      "path": "bundles/rank_live/logo/2026_summer",
+      "bundleName": "rank_live/logo/2026_summer",
+      "sha256": "9ede43e64e25a9247d5b76f5915c43c0338939f2d80343ac4eeba100ed819914",
+      "size": 10710
+    },
+    {
+      "path": "bundles/rank_live/logo/2026_winter",
+      "bundleName": "rank_live/logo/2026_winter",
+      "sha256": "bf9b47caeabce372dce5039a758dd942ef1a35a3404704a22eaa91de1d08c5e7",
+      "size": 10665
+    },
+    {
+      "path": "bundles/rank_live/logo/preseason_001",
+      "bundleName": "rank_live/logo/preseason_001",
+      "sha256": "553267d7e09cf3ddb3d392c6987d1f38a018975f8bada5173c6247b8bc0f47af",
+      "size": 10580
+    },
+    {
+      "path": "bundles/rank_live/logo/preseason_002",
+      "bundleName": "rank_live/logo/preseason_002",
+      "sha256": "fcf1dc2acd0cfe7257951369b6dda8c10c4362c172e5eee1e9c97ce6062609b6",
+      "size": 19251
+    }
+  ],
+  "bundleBytes": 2523267
+}
