@@ -3,7 +3,7 @@
   "name": "untitled-rank-live",
   "kind": "rank_live",
   "assetVersion": "7.1.0.95",
-  "updatedAt": "2026-11-28T07:43:11.033237+00:00",
+  "updatedAt": "2026-12-08T03:20:37.587647+09:00",
   "bundleCount": 118,
   "fileCount": 343,
   "totalBytes": 7435479,
@@ -1721,28 +1721,31 @@
       "height": 700
     },
     {
-      "path": "icon/grade_01/main.png",
+      "path": "icon/grade_01/main-2.png",
       "bundleName": "rank_live/icon/grade_01",
       "sha256": "2d78ed8f01e35f65ed7f82fefe1e6441efe35c67b8c5e3d22200b2f5c3304de7",
       "size": 76205,
       "width": 384,
-      "height": 494
+      "height": 494,
+      "sourceName": "main"
     },
     {
-      "path": "icon/grade_01/main-2.png",
+      "path": "icon/grade_01/main.png",
       "bundleName": "rank_live/icon/grade_01",
       "sha256": "92b85b01ad779d2457e07aba90fd039142373fa883e6f72ba7bd07867b1a6c3d",
       "size": 87980,
       "width": 600,
-      "height": 600
+      "height": 600,
+      "sourceName": "main-2"
     },
     {
-      "path": "icon/grade_01/word.png",
+      "path": "icon/grade_01/word-2.png",
       "bundleName": "rank_live/icon/grade_01",
       "sha256": "640f4b0a121ac6f222c59909559bcd628399d8376bb091c497bbc6e55d8bd18d",
       "size": 3858,
       "width": 520,
-      "height": 100
+      "height": 100,
+      "sourceName": "word"
     },
     {
       "path": "icon/grade_01/ef.png",
@@ -1753,12 +1756,13 @@
       "height": 700
     },
     {
-      "path": "icon/grade_01/word-2.png",
+      "path": "icon/grade_01/word.png",
       "bundleName": "rank_live/icon/grade_01",
       "sha256": "2317b6c97e503143b22dee02bf8f2182bd37f60bafbffd0d0748913c6a6a2650",
       "size": 5435,
       "width": 520,
-      "height": 100
+      "height": 100,
+      "sourceName": "word-2"
     },
     {
       "path": "icon/grade_02/main.png",
@@ -1809,44 +1813,49 @@
       "height": 700
     },
     {
-      "path": "icon/grade_03/main.png",
+      "path": "icon/grade_03/main-2.png",
       "bundleName": "rank_live/icon/grade_03",
       "sha256": "46576e33431de0d93820ad8154a2843ec3103752115e932b4d5cfa483e10a9f0",
       "size": 100351,
       "width": 384,
-      "height": 494
-    },
-    {
-      "path": "icon/grade_03/word.png",
-      "bundleName": "rank_live/icon/grade_03",
-      "sha256": "7d7062af39837df566895e24b1f6222fe1641189924decb026de836a6ddd106c",
-      "size": 4498,
-      "width": 520,
-      "height": 100
-    },
-    {
-      "path": "icon/grade_03/main-2.png",
-      "bundleName": "rank_live/icon/grade_03",
-      "sha256": "5e77fcaab5c71eac9e3b9c5c9321a352f85fbacf698a1ad2cfb570ae7a4234e0",
-      "size": 112436,
-      "width": 600,
-      "height": 600
+      "height": 494,
+      "sourceName": "main"
     },
     {
       "path": "icon/grade_03/word-2.png",
       "bundleName": "rank_live/icon/grade_03",
+      "sha256": "7d7062af39837df566895e24b1f6222fe1641189924decb026de836a6ddd106c",
+      "size": 4498,
+      "width": 520,
+      "height": 100,
+      "sourceName": "word"
+    },
+    {
+      "path": "icon/grade_03/main.png",
+      "bundleName": "rank_live/icon/grade_03",
+      "sha256": "5e77fcaab5c71eac9e3b9c5c9321a352f85fbacf698a1ad2cfb570ae7a4234e0",
+      "size": 112436,
+      "width": 600,
+      "height": 600,
+      "sourceName": "main-2"
+    },
+    {
+      "path": "icon/grade_03/word.png",
+      "bundleName": "rank_live/icon/grade_03",
       "sha256": "232af34633bb6571b25d23b18a7004455d3915629794e68453b8e87c8a306fcc",
       "size": 5959,
       "width": 520,
-      "height": 100
+      "height": 100,
+      "sourceName": "word-2"
     },
     {
-      "path": "icon/grade_04/word.png",
+      "path": "icon/grade_04/word-2.png",
       "bundleName": "rank_live/icon/grade_04",
       "sha256": "6814efaac717ad06544fd5e9eb70f6678138acdf1acb14ba61470a1c4b704e8d",
       "size": 3009,
       "width": 520,
-      "height": 100
+      "height": 100,
+      "sourceName": "word"
     },
     {
       "path": "icon/grade_04/ef.png",
@@ -1873,44 +1882,49 @@
       "height": 494
     },
     {
-      "path": "icon/grade_04/word-2.png",
+      "path": "icon/grade_04/word.png",
       "bundleName": "rank_live/icon/grade_04",
       "sha256": "25e0b4bb2334a2eaf191f9c44065c7c0543cfb10eecc3b8b77c83cc9413efad7",
       "size": 4680,
       "width": 520,
-      "height": 100
-    },
-    {
-      "path": "icon/grade_05/word.png",
-      "bundleName": "rank_live/icon/grade_05",
-      "sha256": "390a04fe6611ef832b63ecc894b88e19108681b347715b187a48a32d637b9417",
-      "size": 4190,
-      "width": 520,
-      "height": 100
-    },
-    {
-      "path": "icon/grade_05/main.png",
-      "bundleName": "rank_live/icon/grade_05",
-      "sha256": "f96a9f8194a1b12d0df28b1beb0393dedc9d1b380976200fd6bdf83a6f94fb30",
-      "size": 112611,
-      "width": 440,
-      "height": 494
-    },
-    {
-      "path": "icon/grade_05/main-2.png",
-      "bundleName": "rank_live/icon/grade_05",
-      "sha256": "be29a6203a48318b3dd986b953b0cc9105ceefd503170adc9394e6725f6756d5",
-      "size": 122816,
-      "width": 600,
-      "height": 600
+      "height": 100,
+      "sourceName": "word-2"
     },
     {
       "path": "icon/grade_05/word-2.png",
       "bundleName": "rank_live/icon/grade_05",
+      "sha256": "390a04fe6611ef832b63ecc894b88e19108681b347715b187a48a32d637b9417",
+      "size": 4190,
+      "width": 520,
+      "height": 100,
+      "sourceName": "word"
+    },
+    {
+      "path": "icon/grade_05/main-2.png",
+      "bundleName": "rank_live/icon/grade_05",
+      "sha256": "f96a9f8194a1b12d0df28b1beb0393dedc9d1b380976200fd6bdf83a6f94fb30",
+      "size": 112611,
+      "width": 440,
+      "height": 494,
+      "sourceName": "main"
+    },
+    {
+      "path": "icon/grade_05/main.png",
+      "bundleName": "rank_live/icon/grade_05",
+      "sha256": "be29a6203a48318b3dd986b953b0cc9105ceefd503170adc9394e6725f6756d5",
+      "size": 122816,
+      "width": 600,
+      "height": 600,
+      "sourceName": "main-2"
+    },
+    {
+      "path": "icon/grade_05/word.png",
+      "bundleName": "rank_live/icon/grade_05",
       "sha256": "9db11c0e4c2187c917399e0db7e7d0851b62dfeed432a96c5b6a65b42d43a086",
       "size": 5222,
       "width": 520,
-      "height": 100
+      "height": 100,
+      "sourceName": "word-2"
     },
     {
       "path": "icon/grade_05/ef.png",
@@ -2033,36 +2047,40 @@
       "height": 600
     },
     {
-      "path": "icon/tier_01/main_s.png",
+      "path": "icon/tier_01/main_s-2.png",
       "bundleName": "rank_live/icon/tier_01",
       "sha256": "266a9ae9ca061239fca8ce1f9f43f4a6e1a069dca53fcf2b1f73de8e8496539a",
       "size": 8813,
       "width": 106,
-      "height": 106
+      "height": 106,
+      "sourceName": "main_s"
     },
     {
-      "path": "icon/tier_01/main_s-2.png",
+      "path": "icon/tier_01/main_s.png",
       "bundleName": "rank_live/icon/tier_01",
       "sha256": "e77ad21290578e230c3777a56b4af058bf94d486f73ea889d2d57b081403163a",
       "size": 8993,
       "width": 120,
-      "height": 120
-    },
-    {
-      "path": "icon/tier_02/main_s.png",
-      "bundleName": "rank_live/icon/tier_02",
-      "sha256": "4d89b34a51c961667985d1d8f841a46449d07690402a8d00c5660b38efe8cae0",
-      "size": 9005,
-      "width": 106,
-      "height": 106
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_02/main_s-2.png",
       "bundleName": "rank_live/icon/tier_02",
+      "sha256": "4d89b34a51c961667985d1d8f841a46449d07690402a8d00c5660b38efe8cae0",
+      "size": 9005,
+      "width": 106,
+      "height": 106,
+      "sourceName": "main_s"
+    },
+    {
+      "path": "icon/tier_02/main_s.png",
+      "bundleName": "rank_live/icon/tier_02",
       "sha256": "920eb98b158d0dbcc93c607a21b20d32e3e565971f6b664148db82a02de526b0",
       "size": 9149,
       "width": 120,
-      "height": 120
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_03/main_s.png",
@@ -2177,20 +2195,22 @@
       "height": 106
     },
     {
-      "path": "icon/tier_10/main_s.png",
+      "path": "icon/tier_10/main_s-2.png",
       "bundleName": "rank_live/icon/tier_10",
       "sha256": "eb0bcd63f9edf38438d99e67eea3b74a2315986b5d181fd4ead73bbd0a35cc6c",
       "size": 10244,
       "width": 106,
-      "height": 106
+      "height": 106,
+      "sourceName": "main_s"
     },
     {
-      "path": "icon/tier_10/main_s-2.png",
+      "path": "icon/tier_10/main_s.png",
       "bundleName": "rank_live/icon/tier_10",
       "sha256": "f1e43d7bc189935cc532f859cb5168106f2e9211829f2ff4c58d44a2c7205601",
       "size": 10386,
       "width": 120,
-      "height": 120
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_11/main_s.png",
@@ -2225,36 +2245,40 @@
       "height": 106
     },
     {
-      "path": "icon/tier_13/main_s.png",
+      "path": "icon/tier_13/main_s-2.png",
       "bundleName": "rank_live/icon/tier_13",
       "sha256": "2583a63542d69438695c78ed0e3060f79e0606d4b6767243d8667baa1bef5e74",
       "size": 12054,
       "width": 119,
-      "height": 106
+      "height": 106,
+      "sourceName": "main_s"
     },
     {
-      "path": "icon/tier_13/main_s-2.png",
+      "path": "icon/tier_13/main_s.png",
       "bundleName": "rank_live/icon/tier_13",
       "sha256": "e41aecb9b78e7c1a58d236ab849795bd196a0ef8410766787b46a6346a0aace0",
       "size": 12096,
       "width": 120,
-      "height": 120
-    },
-    {
-      "path": "icon/tier_14/main_s.png",
-      "bundleName": "rank_live/icon/tier_14",
-      "sha256": "52ef3b07d3485535b524bec343da441771ba2b8f47ce9aa1bb7793e8164221de",
-      "size": 11186,
-      "width": 119,
-      "height": 106
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_14/main_s-2.png",
       "bundleName": "rank_live/icon/tier_14",
+      "sha256": "52ef3b07d3485535b524bec343da441771ba2b8f47ce9aa1bb7793e8164221de",
+      "size": 11186,
+      "width": 119,
+      "height": 106,
+      "sourceName": "main_s"
+    },
+    {
+      "path": "icon/tier_14/main_s.png",
+      "bundleName": "rank_live/icon/tier_14",
       "sha256": "7b5fb02c8810e3747060e14e4027ba86b00255e18a3fdcc589ee6bfa8728f72f",
       "size": 11228,
       "width": 120,
-      "height": 120
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_15/main_s.png",
@@ -2273,52 +2297,58 @@
       "height": 106
     },
     {
-      "path": "icon/tier_16/main_s.png",
+      "path": "icon/tier_16/main_s-2.png",
       "bundleName": "rank_live/icon/tier_16",
       "sha256": "f7e3986177e308889e783d9de762fb7c06611c5398a3707319400037749997f9",
       "size": 11159,
       "width": 119,
-      "height": 106
+      "height": 106,
+      "sourceName": "main_s"
     },
     {
-      "path": "icon/tier_16/main_s-2.png",
+      "path": "icon/tier_16/main_s.png",
       "bundleName": "rank_live/icon/tier_16",
       "sha256": "d52994b990c41cf9edf1ee6b6880c0b484ae981bbf4f3caf26e5dc978de7ab68",
       "size": 11158,
       "width": 120,
-      "height": 120
-    },
-    {
-      "path": "icon/tier_17/main_s.png",
-      "bundleName": "rank_live/icon/tier_17",
-      "sha256": "98397dd6c911de6c6ef0c62f768e63745856740c8910442293554775bab29725",
-      "size": 12590,
-      "width": 119,
-      "height": 106
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_17/main_s-2.png",
       "bundleName": "rank_live/icon/tier_17",
+      "sha256": "98397dd6c911de6c6ef0c62f768e63745856740c8910442293554775bab29725",
+      "size": 12590,
+      "width": 119,
+      "height": 106,
+      "sourceName": "main_s"
+    },
+    {
+      "path": "icon/tier_17/main_s.png",
+      "bundleName": "rank_live/icon/tier_17",
       "sha256": "cdd50fe4b4fc3225ac4a62276aeacb0feed3d92ca9d496b4f1818c425b40ad08",
       "size": 12649,
       "width": 120,
-      "height": 120
-    },
-    {
-      "path": "icon/tier_18/main_s.png",
-      "bundleName": "rank_live/icon/tier_18",
-      "sha256": "61cce0ba51bf2a68720724a7f963effc524f39d42f81ef06cc131559c35eb3dc",
-      "size": 11814,
-      "width": 119,
-      "height": 106
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_18/main_s-2.png",
       "bundleName": "rank_live/icon/tier_18",
+      "sha256": "61cce0ba51bf2a68720724a7f963effc524f39d42f81ef06cc131559c35eb3dc",
+      "size": 11814,
+      "width": 119,
+      "height": 106,
+      "sourceName": "main_s"
+    },
+    {
+      "path": "icon/tier_18/main_s.png",
+      "bundleName": "rank_live/icon/tier_18",
       "sha256": "52736b9f6af2e2fbe60e33c3115fe7986bca84105754fad5ab6d361470460eff",
       "size": 11802,
       "width": 120,
-      "height": 120
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_19/main_s.png",
@@ -2337,36 +2367,40 @@
       "height": 106
     },
     {
-      "path": "icon/tier_20/main_s.png",
+      "path": "icon/tier_20/main_s-2.png",
       "bundleName": "rank_live/icon/tier_20",
       "sha256": "702044f02d47225dd043494995471931dca648286127dddb116fbfdf86607138",
       "size": 12017,
       "width": 119,
-      "height": 106
+      "height": 106,
+      "sourceName": "main_s"
     },
     {
-      "path": "icon/tier_20/main_s-2.png",
+      "path": "icon/tier_20/main_s.png",
       "bundleName": "rank_live/icon/tier_20",
       "sha256": "bc77a4d9147aa20582a7c9b5edc09645236810c8f1aa9cce5b2c997ea5924184",
       "size": 12021,
       "width": 120,
-      "height": 120
-    },
-    {
-      "path": "icon/tier_21/main_s.png",
-      "bundleName": "rank_live/icon/tier_21",
-      "sha256": "289ab5bc72c8919ec6d86277bb1b00840801663acfe3ccef23054fbf528d792e",
-      "size": 13754,
-      "width": 119,
-      "height": 117
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_21/main_s-2.png",
       "bundleName": "rank_live/icon/tier_21",
+      "sha256": "289ab5bc72c8919ec6d86277bb1b00840801663acfe3ccef23054fbf528d792e",
+      "size": 13754,
+      "width": 119,
+      "height": 117,
+      "sourceName": "main_s"
+    },
+    {
+      "path": "icon/tier_21/main_s.png",
+      "bundleName": "rank_live/icon/tier_21",
       "sha256": "5c587f2c529c67b2af06e3d17a6ce7d6204b939548c47c91a85f547429fb3fc9",
       "size": 13680,
       "width": 120,
-      "height": 120
+      "height": 120,
+      "sourceName": "main_s-2"
     },
     {
       "path": "icon/tier_22/main_s.png",
